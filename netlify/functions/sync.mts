@@ -7,6 +7,8 @@ interface HistoryEntry {
   date: string;
   shortDate?: string;
   mode: string;
+  playStyle?: string;
+  batchSplit?: number | null;
   batchIndex?: number | null;
   total: number;
   correct: number;
@@ -28,6 +30,8 @@ interface SyncPayload {
   history: HistoryEntry[];
   charStats: Record<string, CharStat>;
   statsClearedAt: number;
+  pronounceMap?: Record<string, string>;
+  pronounceUpdatedAt?: number;
   updatedAt: number;
 }
 
@@ -70,6 +74,8 @@ function sanitizeHistory(input: unknown): HistoryEntry[] {
       date: typeof r.date === "string" ? r.date.slice(0, 32) : "",
       shortDate: typeof r.shortDate === "string" ? r.shortDate.slice(0, 16) : undefined,
       mode: typeof r.mode === "string" ? r.mode.slice(0, 24) : "random",
+      playStyle: r.playStyle === "listen" ? "listen" : "read",
+      batchSplit: r.batchSplit === 9 ? 9 : (r.batchSplit === 5 ? 5 : null),
       batchIndex: typeof r.batchIndex === "number" ? r.batchIndex : null,
       total: Math.max(0, Math.min(5000, Number(r.total) || 0)),
       correct: Math.max(0, Math.min(5000, Number(r.correct) || 0)),
@@ -93,6 +99,22 @@ function sanitizeCharStats(input: unknown): Record<string, CharStat> {
       correct: Math.max(0, Math.min(100000, Number(st.correct) || 0)),
       wrong: Math.max(0, Math.min(100000, Number(st.wrong) || 0)),
     };
+    count++;
+  }
+  return out;
+}
+
+function sanitizePronounceMap(input: unknown): Record<string, string> {
+  if (!input || typeof input !== "object" || Array.isArray(input)) return {};
+  const out: Record<string, string> = {};
+  let count = 0;
+  for (const [k, v] of Object.entries(input as Record<string, unknown>)) {
+    if (count >= 300) break;
+    if (typeof v !== "string") continue;
+    const key = k.trim();
+    const val = v.trim();
+    if (Array.from(key).length !== 1 || val.length === 0 || Array.from(val).length > 8) continue;
+    out[key] = val;
     count++;
   }
   return out;
@@ -148,6 +170,8 @@ export default async (req: Request, context: Context) => {
         history: sanitizeHistory(body.history),
         charStats: sanitizeCharStats(body.charStats),
         statsClearedAt: Number(body.statsClearedAt) || 0,
+        pronounceMap: sanitizePronounceMap(body.pronounceMap),
+        pronounceUpdatedAt: Number(body.pronounceUpdatedAt) || 0,
         updatedAt: Date.now(),
       };
 

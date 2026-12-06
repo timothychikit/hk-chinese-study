@@ -904,6 +904,225 @@
       margin-bottom: 14px;
     }
 
+    .batch-grid.split-9 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .split-toggle {
+      display: inline-flex;
+      background: #F6EDE3;
+      padding: 3px;
+      border-radius: 12px;
+      gap: 4px;
+    }
+
+    .split-btn {
+      border: none;
+      background: transparent;
+      color: var(--ink-soft);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+
+    .split-btn.active {
+      background: #FFFFFF;
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(80, 50, 70, 0.08);
+    }
+
+    /* Play Style Selector (Flashcard vs Listening 4-choice) */
+    .play-style-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .play-style-card {
+      border: 2px solid var(--border);
+      background: #FFFBF6;
+      border-radius: 16px;
+      padding: 11px 12px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .play-style-card strong {
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--ink);
+    }
+
+    .play-style-card span {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .play-style-card.selected {
+      background: var(--blue-bg);
+      border-color: var(--blue);
+      box-shadow: 0 4px 12px rgba(91, 141, 239, 0.2);
+    }
+
+    /* Listening 4-Choice Stage */
+    .listen-stage {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      width: 100%;
+      flex: 1;
+      padding: 4px 0;
+    }
+
+    .listen-stage.active {
+      display: flex;
+    }
+
+    .listen-prompt-box {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .listen-hint {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    .listen-grid {
+      width: min(420px, 100%);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .listen-choice {
+      position: relative;
+      aspect-ratio: 1.08 / 1;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF5 100%);
+      border: 3px solid #F2DEC9;
+      border-radius: 26px;
+      box-shadow: 0 6px 0 #E5D2BF, 0 10px 22px rgba(90, 52, 72, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-kai);
+      font-size: clamp(68px, 18vw, 96px);
+      line-height: 1;
+      color: var(--ink);
+      cursor: pointer;
+      user-select: none;
+      transition: transform 0.12s ease, border-color 0.16s ease, background 0.16s ease, opacity 0.16s ease;
+    }
+
+    .listen-choice.sans {
+      font-family: var(--font-sans-char);
+      font-weight: 700;
+    }
+
+    .listen-choice.grid-on::before,
+    .listen-choice.grid-on::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+    }
+
+    .listen-choice.grid-on::before {
+      top: 14px;
+      bottom: 14px;
+      left: 50%;
+      border-left: 1.5px dashed rgba(242, 198, 174, 0.65);
+    }
+
+    .listen-choice.grid-on::after {
+      left: 14px;
+      right: 14px;
+      top: 50%;
+      border-top: 1.5px dashed rgba(242, 198, 174, 0.65);
+    }
+
+    .listen-choice:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #E5D2BF;
+    }
+
+    .listen-choice.correct-choice {
+      background: var(--green-bg);
+      border-color: var(--green);
+      box-shadow: 0 6px 0 var(--green-dark);
+      transform: scale(1.03);
+    }
+
+    .listen-choice.wrong-choice {
+      background: var(--red-bg);
+      border-color: var(--red);
+      box-shadow: 0 6px 0 var(--red-dark);
+      animation: shake 0.32s ease;
+    }
+
+    .listen-choice.dimmed {
+      opacity: 0.45;
+    }
+
+    .listen-choice .choice-mark {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      font-family: var(--font-ui);
+      font-size: 24px;
+      line-height: 1;
+    }
+
+    .listen-choice .choice-char {
+      position: relative;
+      z-index: 1;
+    }
+
+    .pronounce-textarea {
+      width: 100%;
+      min-height: 92px;
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--ink);
+      background: #FFFDFB;
+      resize: vertical;
+      outline: none;
+    }
+
+    .pronounce-textarea:focus {
+      border-color: var(--blue);
+    }
+
+    .pronounce-chip {
+      border: 1.5px solid #CFE0FF;
+      background: var(--blue-bg);
+      color: #244586;
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
     .batch-card {
       border: 2px solid var(--border);
       background: #FFFBF6;
@@ -1334,13 +1553,31 @@
         </div>
 
         <div class="mode-tabs" role="tablist">
-          <button class="mode-tab active" id="tab-batch" type="button" role="tab">📦 分 5 份練習</button>
+          <button class="mode-tab active" id="tab-batch" type="button" role="tab">📦 分組集中練習</button>
           <button class="mode-tab" id="tab-random" type="button" role="tab">🎲 全部隨機抽考</button>
         </div>
 
-        <!-- Mode A: 5-Batch Practice -->
+        <p class="section-label" style="margin-bottom:6px;">揀選玩法：</p>
+        <div class="play-style-row" id="play-style-row">
+          <button class="play-style-card selected" id="style-read-btn" type="button" data-style="read">
+            <strong>🗣️ 睇字讀出來</strong>
+            <span>小朋友讀 · 家長按對錯</span>
+          </button>
+          <button class="play-style-card" id="style-listen-btn" type="button" data-style="listen">
+            <strong>🎧 聽聲搵字（4選1）</strong>
+            <span>自動計分 · 可自己獨立玩</span>
+          </button>
+        </div>
+
+        <!-- Mode A: Batch Practice (5 batches OR 9 sheets) -->
         <div id="mode-panel-batch">
-          <p class="section-label">字庫已平均分成 5 份，揀選想集中練習的一份（出字次序會隨機）：</p>
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+            <p class="section-label" style="margin:0;">分組方式：</p>
+            <div class="split-toggle" id="home-split-toggle">
+              <button class="split-btn active" type="button" data-split="5">📦 分 5 份</button>
+              <button class="split-btn" type="button" data-split="9">📑 生字表 1–9</button>
+            </div>
+          </div>
           <div class="batch-grid" id="batch-grid"></div>
 
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
@@ -1349,7 +1586,7 @@
               <button class="pill" type="button" data-bcount="10">抽 10 字</button>
               <button class="pill" type="button" data-bcount="20">抽 20 字</button>
             </div>
-            <button class="icon-btn" id="toggle-batch-preview-btn" type="button" style="height:34px;font-size:13px;">👀 查看本份生字</button>
+            <button class="icon-btn" id="toggle-batch-preview-btn" type="button" style="height:34px;font-size:13px;">👀 查看本組生字</button>
           </div>
 
           <div class="batch-preview-drawer" id="batch-preview-drawer">
@@ -1434,7 +1671,8 @@
         <button class="icon-btn" id="game-finish-early-btn" type="button" title="提早睇總結">結算</button>
       </div>
 
-      <div class="card-stage">
+      <!-- Stage A: Read-Aloud Flashcard Mode -->
+      <div class="card-stage" id="read-stage">
         <div class="flashcard grid-on" id="flashcard">
           <div class="card-badge" id="mistake-badge">🎯 錯字重溫</div>
           <div class="char-display" id="char-display">字</div>
@@ -1457,11 +1695,22 @@
         </div>
       </div>
 
+      <!-- Stage B: Listen & Pick 4-Choice Mode -->
+      <div class="listen-stage" id="listen-stage">
+        <div class="listen-prompt-box">
+          <button class="btn btn-blue speak-btn" id="listen-speak-btn" type="button">
+            🔊 再聽一次發音
+          </button>
+          <p class="listen-hint" id="listen-hint">聽清楚廣東話發音，點揀下面正確嘅字！</p>
+        </div>
+        <div class="listen-grid" id="listen-grid"></div>
+      </div>
+
       <div class="game-footer">
         <button class="btn btn-soft" id="btn-undo" type="button" disabled>↩️ 撤銷上一題</button>
         <button class="btn btn-soft" id="btn-toggle-font" type="button">字體：楷體</button>
       </div>
-      <div class="kbd-hint">電腦快捷鍵：空白鍵 讀出個字 ｜ ← 讀錯 ｜ → 讀啱</div>
+      <div class="kbd-hint" id="kbd-hint">電腦快捷鍵：空白鍵 讀出個字 ｜ ← 讀錯 ｜ → 讀啱</div>
     </section>
 
     <!-- SCREEN 3: SUMMARY -->
@@ -1658,6 +1907,23 @@
 
         <div id="settings-voice-status" class="tip-box" style="margin-top:12px;display:none;"></div>
 
+        <div style="margin-top:16px;padding-top:14px;border-top:2px dashed var(--border);">
+          <div style="font-size:15px;font-weight:800;margin-bottom:4px;">🗣️ 自訂廣東話多音字讀音（雲端同步）</div>
+          <div style="font-size:12px;color:var(--ink-soft);margin-bottom:8px;">
+            如某個多音字單獨讀唔啱心水（例如「什」讀咗「雜」），每行填 <code>原字=同音字</code>，畫面照顯示原字但會用同音字發音：
+          </div>
+          <textarea
+            id="set-pronounce-input"
+            class="pronounce-textarea"
+            placeholder="例如：&#10;什=甚&#10;應=英"
+            spellcheck="false"
+          ></textarea>
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;">
+            <div style="display:flex;flex-wrap:wrap;gap:6px;" id="pronounce-chips"></div>
+            <button class="btn btn-soft" id="save-pronounce-btn" type="button" style="padding:9px 14px;font-size:14px;">💾 儲存讀音修正</button>
+          </div>
+        </div>
+
         <details style="margin-top:12px;font-size:13px;color:var(--ink-soft);">
           <summary style="cursor:pointer;font-weight:700;padding:4px 0;">🔍 檢查此裝置偵測到的所有中文／粵語聲音</summary>
           <div id="settings-voice-debug" style="margin-top:8px;padding:10px;background:#FFFBF6;border:1.5px solid var(--border);border-radius:12px;line-height:1.7;word-break:break-word;"></div>
@@ -1710,7 +1976,11 @@
 
       <div class="panel">
         <div class="panel-title">
-          <span>📦 分 5 份練習進度</span>
+          <span>📦 分組練習進度</span>
+          <div class="split-toggle" id="stats-split-toggle">
+            <button class="split-btn active" type="button" data-split="5">分 5 份</button>
+            <button class="split-btn" type="button" data-split="9">生字表 1–9</button>
+          </div>
         </div>
         <div class="batch-stat-list" id="stats-batch-list"></div>
       </div>
@@ -1744,9 +2014,16 @@
         MISTAKES: 'csg_mistakes_v1',
         HISTORY: 'csg_history_v1',
         CHAR_STATS: 'csg_char_stats_v1',
+        PRONOUNCE_MAP: 'csg_pronounce_v1',
         SETTINGS: 'csg_settings_v1',
         SYNC_META: 'csg_sync_meta_v1'
       };
+
+      const DEFAULT_PRONOUNCE_MAP = {
+        '什': '甚'
+      };
+
+      const SHEET_NUMS = ['一', '二', '三', '四', '五', '六', '七', '八', '九'];
 
       const LEGACY_SAMPLE_WORDS = '大小多少上下左右前後日月水火山石田土木禾竹米人口手足耳目舌牙爸媽哥姊弟妹家學老師同學朋友花草樹木鳥魚蟲貓狗天雲風雨雪星紅黃藍綠黑白';
       const SAMPLE_WORDS = [
@@ -1770,6 +2047,8 @@
         sfx: 'on',
         roundCount: '20',
         homeTab: 'batch',
+        playStyle: 'read', // 'read' | 'listen'
+        batchSplit: 5, // 5 | 9
         selectedBatch: 1,
         batchCount: 'all',
         syncCode: 'default'
@@ -1780,11 +2059,13 @@
       let mistakes = [];
       let history = [];
       let charStats = {}; // { [char]: { correct: number, wrong: number } }
+      let pronounceMap = { ...DEFAULT_PRONOUNCE_MAP };
       let settings = { ...DEFAULT_SETTINGS };
       let syncMeta = {
         wordsUpdatedAt: 0,
         mistakesUpdatedAt: 0,
         statsClearedAt: 0,
+        pronounceUpdatedAt: 0,
         pendingSync: false,
         lastSyncedAt: 0
       };
@@ -1796,7 +2077,10 @@
       // Active game session state
       let session = {
         mode: 'random', // 'batch' | 'random' | 'mistakes' | 'retryWrong'
-        batchIndex: null, // 1..5 when mode === 'batch'
+        playStyle: 'read', // 'read' | 'listen'
+        batchSplit: 5, // 5 | 9
+        batchIndex: null, // 1..5 or 1..9 when mode === 'batch'
+        sourcePool: [], // full batch/pool for distractors in listen mode
         deck: [],
         index: 0,
         answers: [], // [{ char, correct: boolean, wasInMistakes: boolean }]
@@ -1842,9 +2126,16 @@
         return copy;
       }
 
-      // Split word list evenly into 5 batches (1..5)
-      function getBatches(list) {
-        const totalBatches = 5;
+      // Split word list evenly into 5 batches OR 9 sheets (生字表一至九)
+      function getBatchLabel(splitCount, idx) {
+        if (splitCount === 9) {
+          return `表（${SHEET_NUMS[idx - 1] || idx}）`;
+        }
+        return `第 ${idx} 份`;
+      }
+
+      function getBatches(list, splitCount = 5) {
+        const totalBatches = splitCount === 9 ? 9 : 5;
         const n = list.length;
         const base = Math.floor(n / totalBatches);
         const rem = n % totalBatches;
@@ -1854,6 +2145,8 @@
           const size = base + (i < rem ? 1 : 0);
           result.push({
             index: i + 1,
+            split: totalBatches,
+            label: getBatchLabel(totalBatches, i + 1),
             start: size > 0 ? offset + 1 : 0,
             end: size > 0 ? offset + size : 0,
             chars: list.slice(offset, offset + size)
@@ -1863,15 +2156,24 @@
         return result;
       }
 
-      function getModeLabel(mode, batchIndex) {
-        if (mode === 'batch' && batchIndex) return `第 ${batchIndex} 份`;
-        if (mode === 'mistakes') return '錯字本';
-        if (mode === 'retryWrong') return '重溫錯字';
-        return '全部隨機';
+      function getModeLabel(mode, batchIndex, batchSplit, playStyle) {
+        let base;
+        if (mode === 'batch' && batchIndex) {
+          base = getBatchLabel(batchSplit === 9 ? 9 : 5, batchIndex);
+        } else if (mode === 'mistakes') {
+          base = '錯字本';
+        } else if (mode === 'retryWrong') {
+          base = '重溫錯字';
+        } else {
+          base = '全部隨機';
+        }
+        return playStyle === 'listen' ? `${base} · 聽聲` : base;
       }
 
-      function getShortModeTag(mode, batchIndex) {
-        if (mode === 'batch' && batchIndex) return `第${batchIndex}份`;
+      function getShortModeTag(mode, batchIndex, batchSplit) {
+        if (mode === 'batch' && batchIndex) {
+          return batchSplit === 9 ? `表${SHEET_NUMS[batchIndex - 1] || batchIndex}` : `第${batchIndex}份`;
+        }
         if (mode === 'mistakes') return '錯字本';
         if (mode === 'retryWrong') return '重溫';
         return '全部';
@@ -1921,6 +2223,17 @@
         }
 
         try {
+          const savedPronounce = JSON.parse(localStorage.getItem(STORAGE_KEYS.PRONOUNCE_MAP) || 'null');
+          if (savedPronounce && typeof savedPronounce === 'object' && !Array.isArray(savedPronounce)) {
+            pronounceMap = savedPronounce;
+          } else {
+            pronounceMap = { ...DEFAULT_PRONOUNCE_MAP };
+          }
+        } catch (e) {
+          pronounceMap = { ...DEFAULT_PRONOUNCE_MAP };
+        }
+
+        try {
           const savedMeta = JSON.parse(localStorage.getItem(STORAGE_KEYS.SYNC_META) || 'null');
           if (savedMeta && typeof savedMeta === 'object') {
             syncMeta = { ...syncMeta, ...savedMeta };
@@ -1942,6 +2255,10 @@
 
       function saveCharStats() {
         try { localStorage.setItem(STORAGE_KEYS.CHAR_STATS, JSON.stringify(charStats)); } catch (e) {}
+      }
+
+      function savePronounceMap() {
+        try { localStorage.setItem(STORAGE_KEYS.PRONOUNCE_MAP, JSON.stringify(pronounceMap)); } catch (e) {}
       }
 
       function saveSettings() {
@@ -2127,6 +2444,20 @@
               }
               charStats = mergedStats;
             }
+            // 4. Custom Cantonese pronunciation overrides: newest edit wins
+            const rPronounceAt = Number(remote.pronounceUpdatedAt) || 0;
+            if (remote.pronounceMap && typeof remote.pronounceMap === 'object' && !Array.isArray(remote.pronounceMap)) {
+              if (rPronounceAt > (syncMeta.pronounceUpdatedAt || 0)) {
+                pronounceMap = remote.pronounceMap;
+                syncMeta.pronounceUpdatedAt = rPronounceAt;
+                savePronounceMap();
+                pulledUpdates = true;
+              } else if ((syncMeta.pronounceUpdatedAt || 0) > rPronounceAt) {
+                shouldPush = true;
+              }
+            } else if ((syncMeta.pronounceUpdatedAt || 0) > 0 || Object.keys(pronounceMap).length > 0) {
+              shouldPush = true;
+            }
             saveCharStats();
             saveSyncMeta();
           }
@@ -2139,7 +2470,9 @@
               mistakesUpdatedAt: syncMeta.mistakesUpdatedAt || Date.now(),
               history: history.slice(0, 50),
               charStats,
-              statsClearedAt: syncMeta.statsClearedAt || 0
+              statsClearedAt: syncMeta.statsClearedAt || 0,
+              pronounceMap,
+              pronounceUpdatedAt: syncMeta.pronounceUpdatedAt || 0
             };
             const postRes = await fetch(endpoint, {
               method: 'POST',
@@ -2161,6 +2494,7 @@
             if ($('screen-home').classList.contains('active')) renderHome();
             if ($('screen-stats').classList.contains('active')) renderStatsScreen();
             if ($('screen-bank').classList.contains('active')) renderBankScreen();
+            if ($('screen-settings').classList.contains('active')) renderSettingsScreen();
           }
 
           if (pulledWords) {
@@ -2547,17 +2881,35 @@
         }
       }
 
-      // Cantonese single-character polyphone fixes so TTS uses the intended school reading
-      const CANTONESE_TTS_OVERRIDES = {
-        '什': '甚' // 「什麼」讀 sam6，避免系統單字讀成「雜」
-      };
-
+      // Cantonese single-character polyphone fixes (user-editable in Settings & synced to cloud)
       function getSpokenText(rawText) {
         const text = String(rawText || '');
-        if (settings.lang === 'zh-HK' && Array.from(text).length === 1 && CANTONESE_TTS_OVERRIDES[text]) {
-          return CANTONESE_TTS_OVERRIDES[text];
+        if (settings.lang === 'zh-HK' && Array.from(text).length === 1 && pronounceMap && pronounceMap[text]) {
+          return pronounceMap[text];
         }
         return text;
+      }
+
+      function parsePronounceText(raw) {
+        const out = {};
+        const lines = String(raw || '').split(/\r?\n/);
+        lines.forEach(line => {
+          const trimmed = line.trim();
+          if (!trimmed) return;
+          const m = trimmed.match(/^(\S)\s*[=＝:：→\->\s]\s*(.+)$/);
+          if (m) {
+            const key = m[1].trim();
+            const val = m[2].trim();
+            if (Array.from(key).length === 1 && val.length > 0 && Array.from(val).length <= 8) {
+              out[key] = val;
+            }
+          }
+        });
+        return out;
+      }
+
+      function formatPronounceMap(mapObj) {
+        return Object.entries(mapObj || {}).map(([k, v]) => `${k}=${v}`).join('\n');
       }
 
       let speakSafetyTimer = null;
@@ -2635,9 +2987,14 @@
         return '普通話 (中國)';
       }
 
-      // Compute summary metrics for a specific batch (1..5)
-      function getBatchPerformance(batchIdx) {
-        const records = history.filter(h => h.mode === 'batch' && Number(h.batchIndex) === batchIdx);
+      // Compute summary metrics for a specific batch (splitCount: 5 or 9)
+      function getBatchPerformance(batchIdx, splitCount = 5) {
+        const targetSplit = splitCount === 9 ? 9 : 5;
+        const records = history.filter(h => {
+          if (h.mode !== 'batch') return false;
+          const recSplit = h.batchSplit === 9 ? 9 : 5;
+          return recSplit === targetSplit && Number(h.batchIndex) === batchIdx;
+        });
         if (records.length === 0) {
           return { count: 0, latest: null, best: null };
         }
@@ -2658,6 +3015,11 @@
         $('pill-all').textContent = `全部 (${words.length} 字)`;
         updateVoiceStatusUI();
 
+        // Play style selector (read vs listen)
+        const isListen = settings.playStyle === 'listen';
+        $('style-read-btn').classList.toggle('selected', !isListen);
+        $('style-listen-btn').classList.toggle('selected', isListen);
+
         // Mode tabs
         const isBatchTab = settings.homeTab !== 'random';
         $('tab-batch').classList.toggle('active', isBatchTab);
@@ -2665,28 +3027,35 @@
         $('mode-panel-batch').style.display = isBatchTab ? 'block' : 'none';
         $('mode-panel-random').style.display = isBatchTab ? 'none' : 'block';
 
-        // Render 5 Batches
-        const batches = getBatches(words);
-        if (!settings.selectedBatch || settings.selectedBatch < 1 || settings.selectedBatch > 5) {
+        // Split mode toggle (5 batches vs 9 sheets)
+        const splitCount = settings.batchSplit === 9 ? 9 : 5;
+        document.querySelectorAll('#home-split-toggle .split-btn').forEach(btn => {
+          btn.classList.toggle('active', Number(btn.getAttribute('data-split')) === splitCount);
+        });
+
+        // Render Batches
+        const batches = getBatches(words, splitCount);
+        if (!settings.selectedBatch || settings.selectedBatch < 1 || settings.selectedBatch > splitCount) {
           settings.selectedBatch = 1;
         }
         const selectedBatchObj = batches[settings.selectedBatch - 1] || batches[0];
 
         const batchGrid = $('batch-grid');
+        batchGrid.classList.toggle('split-9', splitCount === 9);
         batchGrid.innerHTML = '';
         batches.forEach(b => {
-          const perf = getBatchPerformance(b.index);
+          const perf = getBatchPerformance(b.index, splitCount);
           const card = document.createElement('button');
           card.type = 'button';
           card.className = `batch-card ${b.index === settings.selectedBatch ? 'selected' : ''}`;
           card.disabled = b.chars.length === 0;
-          const snippet = b.chars.slice(0, 5).join('') + (b.chars.length > 5 ? '…' : '');
+          const snippet = b.chars.slice(0, splitCount === 9 ? 4 : 5).join('') + (b.chars.length > 4 ? '…' : '');
           const bestHtml = perf.count > 0
             ? `<div class="batch-best">已練 ${perf.count} 次 · 最高 ${perf.best}%</div>`
             : `<div class="batch-best empty">未練習</div>`;
           card.innerHTML = `
             <div class="batch-card-head">
-              <span class="batch-name">第 ${b.index} 份</span>
+              <span class="batch-name">${b.label}</span>
               <span class="batch-size">${b.chars.length} 字</span>
             </div>
             <div class="batch-chars-snippet">${snippet || '（空）'}</div>
@@ -2702,7 +3071,8 @@
 
         // Batch round count pills
         const bSize = selectedBatchObj ? selectedBatchObj.chars.length : 0;
-        $('bpill-all').textContent = `全部這一份 (${bSize} 字)`;
+        const unitLabel = splitCount === 9 ? '全部這一表' : '全部這一份';
+        $('bpill-all').textContent = `${unitLabel} (${bSize} 字)`;
         document.querySelectorAll('#batch-count-pills .pill').forEach(btn => {
           const val = btn.getAttribute('data-bcount');
           btn.classList.toggle('selected', val === String(settings.batchCount || 'all'));
@@ -2711,9 +3081,9 @@
         // Batch preview drawer
         const drawer = $('batch-preview-drawer');
         drawer.classList.toggle('open', batchPreviewOpen && bSize > 0);
-        $('toggle-batch-preview-btn').textContent = batchPreviewOpen ? '收起生字 ▲' : '👀 查看本份生字';
+        $('toggle-batch-preview-btn').textContent = batchPreviewOpen ? '收起生字 ▲' : '👀 查看本組生字';
         if (batchPreviewOpen && bSize > 0) {
-          $('batch-preview-title').textContent = `第 ${selectedBatchObj.index} 份生字（第 ${selectedBatchObj.start}–${selectedBatchObj.end} 字，按任何字可先聽發音）：`;
+          $('batch-preview-title').textContent = `${selectedBatchObj.label}生字（第 ${selectedBatchObj.start}–${selectedBatchObj.end} 字，按任何字可先聽發音）：`;
           const wrap = $('batch-preview-chips');
           wrap.innerHTML = '';
           const frag = document.createDocumentFragment();
@@ -2723,13 +3093,20 @@
           wrap.appendChild(frag);
         }
 
-        // Start batch button
+        // Start buttons
         const plannedBatchCount = settings.batchCount === 'all'
           ? bSize
           : Math.min(Number(settings.batchCount) || bSize, bSize);
         const startBatchBtn = $('start-batch-btn');
         startBatchBtn.disabled = bSize === 0;
-        startBatchBtn.innerHTML = `<span>✨ 開始練習第 ${settings.selectedBatch} 份！（共 ${plannedBatchCount} 字）</span>`;
+        const selLabel = selectedBatchObj ? selectedBatchObj.label : getBatchLabel(splitCount, settings.selectedBatch);
+        startBatchBtn.innerHTML = isListen
+          ? `<span>🎧 聽聲搵字 · ${selLabel}（共 ${plannedBatchCount} 字）</span>`
+          : `<span>✨ 開始練習${selLabel}！（共 ${plannedBatchCount} 字）</span>`;
+
+        const startRandomBtn = $('start-game-btn');
+        startRandomBtn.disabled = words.length === 0;
+        startRandomBtn.textContent = isListen ? '🎧 開始隨機聽聲搵字！' : '✨ 開始隨機認字！';
 
         // Highlight selected random round count pill
         document.querySelectorAll('#count-pills .pill').forEach(btn => {
@@ -2746,9 +3123,6 @@
           mBtn.style.display = 'none';
         }
 
-        // Disable random start if empty
-        $('start-game-btn').disabled = words.length === 0;
-
         // Recent history preview on Home (latest 5)
         const histPanel = $('history-panel');
         const histList = $('history-list');
@@ -2758,7 +3132,7 @@
           history.slice(0, 5).forEach(item => {
             const row = document.createElement('div');
             row.className = 'history-item';
-            const modeTag = getModeLabel(item.mode, item.batchIndex);
+            const modeTag = getModeLabel(item.mode, item.batchIndex, item.batchSplit, item.playStyle);
             row.innerHTML = `
               <div>
                 <div style="font-weight:800;"><span class="mode-pill-tag">${modeTag}</span>共 ${item.total} 字</div>
@@ -2778,18 +3152,24 @@
       }
 
       // Start Game
-      function startSession(mode, customPool, batchIndex = null) {
+      function startSession(mode, customPool, batchIndex = null, splitOverride = null, styleOverride = null) {
+        unlockAudioForIOS();
+        const activeStyle = styleOverride || settings.playStyle || 'read';
+        const activeSplit = (splitOverride === 9 || splitOverride === 5) ? splitOverride : (settings.batchSplit === 9 ? 9 : 5);
         let pool = [];
+        let sourcePool = words.slice();
         let activeBatch = batchIndex;
 
         if (mode === 'retryWrong' && Array.isArray(customPool) && customPool.length > 0) {
           pool = shuffle(customPool);
+          sourcePool = words.length >= 4 ? words.slice() : customPool.slice();
         } else if (mode === 'mistakes') {
           if (mistakes.length === 0) {
             showToast('太好啦！目前無錯字需要重溫');
             return;
           }
           pool = shuffle(mistakes);
+          sourcePool = words.length >= 4 ? words.slice() : mistakes.slice();
         } else if (mode === 'batch') {
           if (words.length === 0) {
             showToast('請先在「字庫」輸入中文單字');
@@ -2797,12 +3177,13 @@
             return;
           }
           activeBatch = Number(batchIndex || settings.selectedBatch || 1);
-          const batches = getBatches(words);
+          const batches = getBatches(words, activeSplit);
           const target = batches[activeBatch - 1];
           if (!target || target.chars.length === 0) {
-            showToast('這一份暫時無字，請揀選其他份數');
+            showToast('這組暫時無字，請揀選其他分組');
             return;
           }
+          sourcePool = target.chars.length >= 4 ? target.chars.slice() : words.slice();
           const shuffled = shuffle(target.chars);
           if (settings.batchCount === 'all' || !settings.batchCount) {
             pool = shuffled;
@@ -2816,6 +3197,7 @@
             showScreen('bank');
             return;
           }
+          sourcePool = words.slice();
           const shuffled = shuffle(words);
           if (settings.roundCount === 'all') {
             pool = shuffled;
@@ -2825,9 +3207,17 @@
           }
         }
 
+        if (activeStyle === 'listen' && words.length < 2) {
+          showToast('聽聲搵字最少需要 2 個字');
+          return;
+        }
+
         session = {
           mode,
+          playStyle: activeStyle,
+          batchSplit: activeSplit,
           batchIndex: activeBatch,
+          sourcePool,
           deck: pool,
           index: 0,
           answers: [],
@@ -2838,20 +3228,133 @@
         renderCurrentCard();
       }
 
+      function buildListenChoices(targetChar) {
+        const spokenTarget = getSpokenText(targetChar);
+        const preferred = (session.sourcePool || []).filter(c => c !== targetChar && getSpokenText(c) !== spokenTarget);
+        const fallback = words.filter(c => c !== targetChar && getSpokenText(c) !== spokenTarget && !preferred.includes(c));
+        const distractors = shuffle(preferred).slice(0, 3);
+        if (distractors.length < 3) {
+          distractors.push(...shuffle(fallback).slice(0, 3 - distractors.length));
+        }
+        return shuffle([targetChar, ...distractors]);
+      }
+
+      function triggerListenSpeak(ch) {
+        const btn = $('listen-speak-btn');
+        speakText(ch, (isSpeaking) => {
+          btn.classList.toggle('speaking', isSpeaking);
+          btn.textContent = isSpeaking ? '🔊 正在讀出...' : '🔊 再聽一次發音';
+        });
+      }
+
+      function handleListenChoice(chosenChar, chosenBtn) {
+        if (session.locked) return;
+        session.locked = true;
+
+        const targetChar = session.deck[session.index];
+        const isCorrect = chosenChar === targetChar;
+        const wasInMistakes = mistakes.includes(targetChar);
+
+        session.answers.push({
+          char: targetChar,
+          correct: isCorrect,
+          wasInMistakes
+        });
+
+        if (!isCorrect) {
+          if (!wasInMistakes) {
+            mistakes.push(targetChar);
+            saveMistakes();
+          }
+        } else {
+          if (wasInMistakes) {
+            mistakes = mistakes.filter(c => c !== targetChar);
+            saveMistakes();
+          }
+        }
+
+        playSfx(isCorrect ? 'correct' : 'wrong');
+
+        // Highlight result on the 4 cards
+        const allBtns = Array.from($('listen-grid').querySelectorAll('.listen-choice'));
+        allBtns.forEach(btn => {
+          btn.disabled = true;
+          const ch = btn.getAttribute('data-char');
+          const mark = btn.querySelector('.choice-mark');
+          if (ch === targetChar) {
+            btn.classList.add('correct-choice');
+            if (mark) mark.textContent = isCorrect ? '🌟' : '✅';
+          } else if (btn === chosenBtn && !isCorrect) {
+            btn.classList.add('wrong-choice');
+            if (mark) mark.textContent = '❌';
+          } else {
+            btn.classList.add('dimmed');
+          }
+        });
+
+        $('listen-hint').textContent = isCorrect
+          ? '🌟 好叻女呀！答啱咗！'
+          : `💪 正確嘅字係「${targetChar}」，睇清楚再記住佢！`;
+
+        const correctCount = session.answers.filter(a => a.correct).length;
+        const wrongCount = session.answers.length - correctCount;
+        $('live-correct').textContent = correctCount;
+        $('live-wrong').textContent = wrongCount;
+        $('progress-fill').style.width = `${Math.round(((session.index + 1) / session.deck.length) * 100)}%`;
+
+        setTimeout(() => {
+          session.locked = false;
+          if (session.index + 1 < session.deck.length) {
+            session.index++;
+            renderCurrentCard();
+          } else {
+            finishSession();
+          }
+        }, isCorrect ? 680 : 1250);
+      }
+
       function renderCurrentCard() {
         const total = session.deck.length;
         const currentChar = session.deck[session.index];
+        const isListen = session.playStyle === 'listen';
 
         const correctCount = session.answers.filter(a => a.correct).length;
         const wrongCount = session.answers.length - correctCount;
 
         const modePrefix = session.mode === 'batch' && session.batchIndex
-          ? `第 ${session.batchIndex} 份 · `
+          ? `${getBatchLabel(session.batchSplit, session.batchIndex)} · `
           : (session.mode === 'mistakes' ? '錯字本 · ' : '');
         $('progress-text').textContent = `${modePrefix}第 ${session.index + 1} / ${total} 題`;
         $('live-correct').textContent = correctCount;
         $('live-wrong').textContent = wrongCount;
         $('progress-fill').style.width = `${Math.round((session.index / total) * 100)}%`;
+
+        $('read-stage').style.display = isListen ? 'none' : 'flex';
+        $('listen-stage').classList.toggle('active', isListen);
+        $('btn-undo').style.visibility = isListen ? 'hidden' : 'visible';
+        $('btn-undo').disabled = isListen || session.answers.length === 0;
+        $('btn-toggle-font').textContent = `字體：${settings.font === 'kai' ? '楷體' : '黑體'}`;
+        $('kbd-hint').textContent = isListen
+          ? '電腦快捷鍵：空白鍵 再聽一次發音 ｜ 數字鍵 1–4 選擇字卡'
+          : '電腦快捷鍵：空白鍵 讀出個字 ｜ ← 讀錯 ｜ → 讀啱';
+
+        if (isListen) {
+          $('listen-hint').textContent = '聽清楚發音，點揀下面正確嘅字！';
+          const grid = $('listen-grid');
+          grid.innerHTML = '';
+          const choices = buildListenChoices(currentChar);
+          choices.forEach(ch => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `listen-choice ${settings.font === 'sans' ? 'sans' : ''} ${settings.grid === 'on' ? 'grid-on' : ''}`;
+            btn.setAttribute('data-char', ch);
+            btn.innerHTML = `<span class="choice-char">${ch}</span><span class="choice-mark"></span>`;
+            btn.addEventListener('click', () => handleListenChoice(ch, btn));
+            grid.appendChild(btn);
+          });
+          triggerListenSpeak(currentChar);
+          return;
+        }
 
         const card = $('flashcard');
         card.classList.remove('feedback-ok', 'feedback-no');
@@ -2871,9 +3374,6 @@
         // Badge if character is in mistakes bank
         const isMistake = mistakes.includes(currentChar);
         $('mistake-badge').classList.toggle('show', isMistake);
-
-        $('btn-undo').disabled = session.answers.length === 0;
-        $('btn-toggle-font').textContent = `字體：${settings.font === 'kai' ? '楷體' : '黑體'}`;
       }
 
       function recordAnswer(isCorrect) {
@@ -2981,6 +3481,8 @@
           date: dateStr,
           shortDate,
           mode: session.mode,
+          playStyle: session.playStyle || 'read',
+          batchSplit: session.mode === 'batch' ? session.batchSplit : null,
           batchIndex: session.batchIndex || null,
           total,
           correct: correctList.length,
@@ -3008,7 +3510,7 @@
           headline = '做得好好！越認越多字啦！';
         }
 
-        const modePrefix = getModeLabel(session.mode, session.batchIndex);
+        const modePrefix = getModeLabel(session.mode, session.batchIndex, session.batchSplit, session.playStyle);
         $('summary-stars').textContent = stars;
         $('summary-headline').textContent = headline;
         $('summary-sub').textContent = `【${modePrefix}】今次一共溫習咗 ${total} 個中文單字`;
@@ -3016,12 +3518,12 @@
         $('sum-wrong').textContent = wrongList.length;
         $('sum-rate').textContent = `${rate}%`;
 
-        // Retry wrong button
+        // Retry wrong button (keeps same play style!)
         const retryBtn = $('sum-retry-wrong-btn');
         if (wrongList.length > 0) {
           retryBtn.style.display = 'inline-flex';
           $('sum-retry-count').textContent = wrongList.length;
-          retryBtn.onclick = () => startSession('retryWrong', wrongList);
+          retryBtn.onclick = () => startSession('retryWrong', wrongList, null, null, session.playStyle);
         } else {
           retryBtn.style.display = 'none';
         }
@@ -3112,6 +3614,26 @@
       }
 
       // Settings Screen
+      function renderPronounceChips() {
+        const wrap = $('pronounce-chips');
+        if (!wrap) return;
+        wrap.innerHTML = '';
+        const entries = Object.entries(pronounceMap || {});
+        if (entries.length === 0) {
+          wrap.innerHTML = '<span style="font-size:12px;color:var(--ink-muted);">暫無自訂讀音</span>';
+          return;
+        }
+        entries.forEach(([ch, reading]) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'pronounce-chip';
+          btn.textContent = `${ch} → ${reading} 🔊`;
+          btn.title = `按此試聽「${ch}」的修正發音`;
+          btn.addEventListener('click', () => speakText(ch));
+          wrap.appendChild(btn);
+        });
+      }
+
       function renderSettingsScreen() {
         $('set-lang').value = settings.lang;
         populateVoiceDropdown();
@@ -3121,6 +3643,8 @@
         $('set-grid').value = settings.grid;
         $('set-sfx').value = settings.sfx;
         $('set-sync-code').value = settings.syncCode || 'default';
+        $('set-pronounce-input').value = formatPronounceMap(pronounceMap);
+        renderPronounceChips();
       }
 
       // Statistics Screen
@@ -3148,10 +3672,11 @@
             const rate = Number(item.rate) || 0;
             const tier = rate >= 85 ? 'high' : (rate >= 60 ? 'mid' : 'low');
             const shortDate = item.shortDate || (item.date ? item.date.slice(5, 10) : '');
-            const shortTag = getShortModeTag(item.mode, item.batchIndex);
+            const shortTag = getShortModeTag(item.mode, item.batchIndex, item.batchSplit);
+            const fullTag = getModeLabel(item.mode, item.batchIndex, item.batchSplit, item.playStyle);
             const col = document.createElement('div');
             col.className = 'trend-col';
-            col.title = `${item.date} · ${getModeLabel(item.mode, item.batchIndex)} · 對 ${item.correct} 錯 ${item.wrong} (${rate}%)`;
+            col.title = `${item.date} · ${fullTag} · 對 ${item.correct} 錯 ${item.wrong} (${rate}%)`;
             col.innerHTML = `
               <div class="trend-pct">${rate}%</div>
               <div class="trend-bar-wrap">
@@ -3161,7 +3686,7 @@
               <div class="trend-date">${shortDate}</div>
             `;
             col.addEventListener('click', () => {
-              showToast(`${item.date}｜${getModeLabel(item.mode, item.batchIndex)}：對 ${item.correct} 錯 ${item.wrong}（${rate}%）`);
+              showToast(`${item.date}｜${fullTag}：對 ${item.correct} 錯 ${item.wrong}（${rate}%）`);
             });
             chart.appendChild(col);
           });
@@ -3169,12 +3694,16 @@
           trendWrap.appendChild(chart);
         }
 
-        // 2. 5-Batch mastery progress
-        const batches = getBatches(words);
+        // 2. Batch / Sheet mastery progress (toggleable 5 batches vs 9 sheets)
+        const splitCount = settings.batchSplit === 9 ? 9 : 5;
+        document.querySelectorAll('#stats-split-toggle .split-btn').forEach(btn => {
+          btn.classList.toggle('active', Number(btn.getAttribute('data-split')) === splitCount);
+        });
+        const batches = getBatches(words, splitCount);
         const batchListEl = $('stats-batch-list');
         batchListEl.innerHTML = '';
         batches.forEach(b => {
-          const perf = getBatchPerformance(b.index);
+          const perf = getBatchPerformance(b.index, splitCount);
           const row = document.createElement('div');
           row.className = 'batch-stat-row';
 
@@ -3183,7 +3712,7 @@
             ? `已練 ${perf.count} 次 ｜ 上次 <strong style="color:var(--blue-dark);">${perf.latest}%</strong> ｜ 最高 <strong style="color:var(--green-dark);">${perf.best}%</strong>`
             : '尚未練習過';
           infoDiv.innerHTML = `
-            <div style="font-weight:900;font-size:15px;">第 ${b.index} 份 <span style="font-size:12px;color:var(--ink-soft);font-weight:700;">（${b.chars.length} 字）</span></div>
+            <div style="font-weight:900;font-size:15px;">${b.label} <span style="font-size:12px;color:var(--ink-soft);font-weight:700;">（${b.chars.length} 字）</span></div>
             <div class="batch-stat-meta">${statusText}</div>
           `;
 
@@ -3196,9 +3725,10 @@
           playBtn.disabled = b.chars.length === 0;
           playBtn.addEventListener('click', () => {
             settings.selectedBatch = b.index;
+            settings.batchSplit = splitCount;
             settings.homeTab = 'batch';
             saveSettings();
-            startSession('batch', null, b.index);
+            startSession('batch', null, b.index, splitCount);
           });
 
           row.appendChild(infoDiv);
@@ -3241,7 +3771,7 @@
           history.forEach((item, idx) => {
             const card = document.createElement('div');
             card.className = 'history-detail-card';
-            const modeTag = getModeLabel(item.mode, item.batchIndex);
+            const modeTag = getModeLabel(item.mode, item.batchIndex, item.batchSplit, item.playStyle);
             const attemptNum = totalSessions - idx;
 
             const top = document.createElement('div');
@@ -3351,6 +3881,34 @@
           renderHome();
         });
 
+        // Play style selector (Read Aloud vs Listen & Pick 4-Choice)
+        document.querySelectorAll('#play-style-row .play-style-card').forEach(btn => {
+          btn.addEventListener('click', () => {
+            settings.playStyle = btn.getAttribute('data-style') === 'listen' ? 'listen' : 'read';
+            saveSettings();
+            renderHome();
+          });
+        });
+
+        // Split mode toggle (5 batches vs 9 sheets) on Home & Stats
+        document.querySelectorAll('#home-split-toggle .split-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            settings.batchSplit = Number(btn.getAttribute('data-split')) === 9 ? 9 : 5;
+            settings.selectedBatch = 1;
+            saveSettings();
+            renderHome();
+          });
+        });
+
+        document.querySelectorAll('#stats-split-toggle .split-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            settings.batchSplit = Number(btn.getAttribute('data-split')) === 9 ? 9 : 5;
+            settings.selectedBatch = 1;
+            saveSettings();
+            renderStatsScreen();
+          });
+        });
+
         // Batch round count pills
         document.querySelectorAll('#batch-count-pills .pill').forEach(btn => {
           btn.addEventListener('click', () => {
@@ -3368,7 +3926,7 @@
 
         // Start batch game
         $('start-batch-btn').addEventListener('click', () => {
-          startSession('batch', null, settings.selectedBatch);
+          startSession('batch', null, settings.selectedBatch, settings.batchSplit);
         });
 
         // Random round count pills
@@ -3444,6 +4002,11 @@
           });
         });
 
+        $('listen-speak-btn').addEventListener('click', () => {
+          const ch = session.deck[session.index];
+          triggerListenSpeak(ch);
+        });
+
         $('btn-correct').addEventListener('click', () => recordAnswer(true));
         $('btn-wrong').addEventListener('click', () => recordAnswer(false));
         $('btn-undo').addEventListener('click', undoLastAnswer);
@@ -3457,6 +4020,17 @@
         // Keyboard shortcuts during gameplay
         document.addEventListener('keydown', (e) => {
           if (!$('screen-game').classList.contains('active')) return;
+          if (session.playStyle === 'listen') {
+            if (e.code === 'Space') {
+              e.preventDefault();
+              $('listen-speak-btn').click();
+            } else if (['1', '2', '3', '4'].includes(e.key)) {
+              const btns = $('listen-grid').querySelectorAll('.listen-choice');
+              const target = btns[Number(e.key) - 1];
+              if (target && !target.disabled) target.click();
+            }
+            return;
+          }
           if (e.code === 'Space') {
             e.preventDefault();
             $('speak-btn').click();
@@ -3474,11 +4048,11 @@
         // Summary controls
         $('sum-play-again-btn').addEventListener('click', () => {
           if (session.mode === 'batch' && session.batchIndex) {
-            startSession('batch', null, session.batchIndex);
+            startSession('batch', null, session.batchIndex, session.batchSplit, session.playStyle);
           } else if (session.mode === 'mistakes' && mistakes.length > 0) {
-            startSession('mistakes');
+            startSession('mistakes', null, null, null, session.playStyle);
           } else {
-            startSession('random');
+            startSession('random', null, null, null, session.playStyle);
           }
         });
         $('sum-home-btn').addEventListener('click', () => showScreen('home'));
@@ -3597,6 +4171,19 @@
 
         $('settings-sync-now').addEventListener('click', () => {
           syncWithCloud({ push: syncMeta.pendingSync, manual: true });
+        });
+
+        $('save-pronounce-btn').addEventListener('click', () => {
+          pronounceMap = parsePronounceText($('set-pronounce-input').value);
+          $('set-pronounce-input').value = formatPronounceMap(pronounceMap);
+          syncMeta.pronounceUpdatedAt = Date.now();
+          syncMeta.pendingSync = true;
+          savePronounceMap();
+          saveSyncMeta();
+          renderPronounceChips();
+          const count = Object.keys(pronounceMap).length;
+          showToast(`已儲存 ${count} 條廣東話讀音修正！`);
+          syncWithCloud({ push: true });
         });
 
         // Unlock HTML5 audio on first user tap so iOS Safari plays SFX reliably (including after TTS & finish timer)

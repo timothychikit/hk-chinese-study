@@ -1,0 +1,29 @@
+{
+  "name": "認字小樂園 · 中文單字溫習遊戲",
+  "short_name": "認字小樂園",
+  "description": "專為小朋友設計的離線中文單字認字溫習遊戲，支援一次過匯入生字、分 5 份練習、語音讀字及學習成績統計。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FFF8F0",
+  "lang": "zh-HK",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

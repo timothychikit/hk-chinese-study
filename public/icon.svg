@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9A8B"/>
+      <stop offset="55%" stop-color="#FF6A88"/>
+      <stop offset="100%" stop-color="#FF99AC"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FFF4E6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="64" y="64" width="384" height="384" rx="64" fill="url(#card)"/>
+  <line x1="256" y1="96" x2="256" y2="416" stroke="#FFD6CC" stroke-width="6" stroke-dasharray="14 14"/>
+  <line x1="96" y1="256" x2="416" y2="256" stroke="#FFD6CC" stroke-width="6" stroke-dasharray="14 14"/>
+  <text x="256" y="328" text-anchor="middle" font-size="228" font-family="Kaiti TC, DFKai-SB, STKaiti, PingFang HK, serif" fill="#3B2F4A" font-weight="700">字</text>
+  <circle cx="408" cy="108" r="44" fill="#FFD166"/>
+  <path d="M408 78 L417 98 L439 101 L423 116 L427 137 L408 127 L389 137 L393 116 L377 101 L399 98 Z" fill="#FFFFFF"/>
+</svg>

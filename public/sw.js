@@ -1,4 +1,4 @@
-const CACHE_NAME = 'chinese-study-game-v6';
+const CACHE_NAME = 'chinese-study-game-v7';
 const ASSETS = [
   './',
   './index.html',

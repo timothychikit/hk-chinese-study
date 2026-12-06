@@ -1803,9 +1803,6 @@
         locked: false
       };
 
-      // Audio context for offline synthesized SFX
-      let audioCtx = null;
-
       // DOM helper
       const $ = (id) => document.getElementById(id);
 
@@ -2190,20 +2187,140 @@
         toastTimer = setTimeout(() => el.classList.remove('show'), 2200);
       }
 
-      // Web Audio SFX (100% offline, zero audio files)
+      // Audio SFX (100% offline: HTML5 <audio> WAV for iOS silent-switch & TTS compatibility, Web Audio fallback)
+      let audioCtx = null;
+      let sfxPlayers = null;
+      let sfxUnlocked = false;
+
+      function createWavUrl(notes) {
+        const sampleRate = 22050;
+        const totalDuration = notes.reduce((m, n) => Math.max(m, n.start + n.duration), 0) + 0.04;
+        const numSamples = Math.ceil(totalDuration * sampleRate);
+        const buffer = new ArrayBuffer(44 + numSamples * 2);
+        const view = new DataView(buffer);
+
+        const writeStr = (off, str) => {
+          for (let i = 0; i < str.length; i++) view.setUint8(off + i, str.charCodeAt(i));
+        };
+        writeStr(0, 'RIFF');
+        view.setUint32(4, 36 + numSamples * 2, true);
+        writeStr(8, 'WAVE');
+        writeStr(12, 'fmt ');
+        view.setUint32(16, 16, true);
+        view.setUint16(20, 1, true); // PCM
+        view.setUint16(22, 1, true); // Mono
+        view.setUint32(24, sampleRate, true);
+        view.setUint32(28, sampleRate * 2, true);
+        view.setUint16(32, 2, true);
+        view.setUint16(34, 16, true);
+        writeStr(36, 'data');
+        view.setUint32(40, numSamples * 2, true);
+
+        const mix = new Float32Array(numSamples);
+        notes.forEach(n => {
+          const startIdx = Math.floor(n.start * sampleRate);
+          const len = Math.floor(n.duration * sampleRate);
+          for (let i = 0; i < len && startIdx + i < numSamples; i++) {
+            const t = i / sampleRate;
+            const env = Math.min(1, t / 0.012) * Math.exp(-3.6 * (t / n.duration));
+            const phase = 2 * Math.PI * n.freq * t;
+            const wave = n.wave === 'triangle'
+              ? (2 / Math.PI) * Math.asin(Math.sin(phase))
+              : Math.sin(phase);
+            mix[startIdx + i] += wave * n.gain * env;
+          }
+        });
+
+        for (let i = 0; i < numSamples; i++) {
+          const clamped = Math.max(-1, Math.min(1, mix[i]));
+          view.setInt16(44 + i * 2, Math.round(clamped * 32767), true);
+        }
+
+        const blob = new Blob([buffer], { type: 'audio/wav' });
+        return URL.createObjectURL(blob);
+      }
+
+      function initSfxPlayers() {
+        if (sfxPlayers) return sfxPlayers;
+        try {
+          const makePlayer = (notes) => {
+            const a = new Audio(createWavUrl(notes));
+            a.preload = 'auto';
+            a.setAttribute('playsinline', '');
+            return a;
+          };
+          sfxPlayers = {
+            correct: makePlayer([
+              { freq: 587.33, start: 0, duration: 0.16, gain: 0.32, wave: 'triangle' },
+              { freq: 880.00, start: 0.09, duration: 0.24, gain: 0.36, wave: 'triangle' }
+            ]),
+            wrong: makePlayer([
+              { freq: 310, start: 0, duration: 0.16, gain: 0.26, wave: 'sine' },
+              { freq: 245, start: 0.11, duration: 0.22, gain: 0.26, wave: 'sine' }
+            ]),
+            finish: makePlayer([
+              { freq: 523.25, start: 0, duration: 0.16, gain: 0.30, wave: 'triangle' },
+              { freq: 659.25, start: 0.11, duration: 0.16, gain: 0.30, wave: 'triangle' },
+              { freq: 783.99, start: 0.22, duration: 0.17, gain: 0.32, wave: 'triangle' },
+              { freq: 1046.50, start: 0.34, duration: 0.38, gain: 0.35, wave: 'triangle' }
+            ])
+          };
+        } catch (e) {
+          sfxPlayers = null;
+        }
+        return sfxPlayers;
+      }
+
+      function unlockAudioForIOS() {
+        if (sfxUnlocked) return;
+        sfxUnlocked = true;
+        const players = initSfxPlayers();
+        if (players) {
+          Object.values(players).forEach(p => {
+            try {
+              p.dataset.unlocking = '1';
+              p.muted = true;
+              const pr = p.play();
+              if (pr && typeof pr.then === 'function') {
+                pr.then(() => {
+                  if (p.dataset.unlocking === '1') {
+                    p.pause();
+                    p.currentTime = 0;
+                    p.muted = false;
+                    p.dataset.unlocking = '0';
+                  }
+                }).catch(() => {
+                  p.muted = false;
+                  p.dataset.unlocking = '0';
+                });
+              } else {
+                if (p.dataset.unlocking === '1') {
+                  p.pause();
+                  p.currentTime = 0;
+                  p.muted = false;
+                  p.dataset.unlocking = '0';
+                }
+              }
+            } catch (e) {
+              p.muted = false;
+              p.dataset.unlocking = '0';
+            }
+          });
+        }
+      }
+
       function getAudioCtx() {
         if (!audioCtx) {
           const Ctx = window.AudioContext || window.webkitAudioContext;
           if (Ctx) audioCtx = new Ctx();
         }
-        if (audioCtx && audioCtx.state === 'suspended') {
+        if (audioCtx && (audioCtx.state === 'suspended' || audioCtx.state === 'interrupted')) {
           audioCtx.resume().catch(() => {});
         }
         return audioCtx;
       }
 
-      function playSfx(type) {
-        if (settings.sfx !== 'on') return;
+      function playSfxWebAudio(type) {
         const ctx = getAudioCtx();
         if (!ctx) return;
 
@@ -2223,17 +2340,36 @@
         };
 
         if (type === 'correct') {
-          playTone(587.33, now, 0.14, 0.14, 'triangle'); // D5
-          playTone(880.00, now + 0.09, 0.22, 0.16, 'triangle'); // A5
+          playTone(587.33, now, 0.14, 0.16, 'triangle');
+          playTone(880.00, now + 0.09, 0.22, 0.18, 'triangle');
         } else if (type === 'wrong') {
-          playTone(310, now, 0.16, 0.11, 'sine');
-          playTone(255, now + 0.11, 0.2, 0.11, 'sine');
+          playTone(310, now, 0.16, 0.13, 'sine');
+          playTone(255, now + 0.11, 0.2, 0.13, 'sine');
         } else if (type === 'finish') {
-          playTone(523.25, now, 0.15, 0.14, 'triangle'); // C5
-          playTone(659.25, now + 0.11, 0.15, 0.14, 'triangle'); // E5
-          playTone(783.99, now + 0.22, 0.16, 0.15, 'triangle'); // G5
-          playTone(1046.50, now + 0.34, 0.36, 0.16, 'triangle'); // C6
+          playTone(523.25, now, 0.15, 0.15, 'triangle');
+          playTone(659.25, now + 0.11, 0.15, 0.15, 'triangle');
+          playTone(783.99, now + 0.22, 0.16, 0.16, 'triangle');
+          playTone(1046.50, now + 0.34, 0.36, 0.18, 'triangle');
         }
+      }
+
+      function playSfx(type) {
+        if (settings.sfx !== 'on') return;
+        const players = initSfxPlayers();
+        const player = players && players[type];
+        if (player) {
+          try {
+            player.dataset.unlocking = '0';
+            player.muted = false;
+            player.currentTime = 0;
+            const pr = player.play();
+            if (pr && typeof pr.catch === 'function') {
+              pr.catch(() => playSfxWebAudio(type));
+            }
+            return;
+          } catch (e) {}
+        }
+        playSfxWebAudio(type);
       }
 
       // Speech Synthesis (Offline TTS across macOS, iOS Safari, Samsung & Android Chrome)
@@ -2411,6 +2547,19 @@
         }
       }
 
+      // Cantonese single-character polyphone fixes so TTS uses the intended school reading
+      const CANTONESE_TTS_OVERRIDES = {
+        '什': '甚' // 「什麼」讀 sam6，避免系統單字讀成「雜」
+      };
+
+      function getSpokenText(rawText) {
+        const text = String(rawText || '');
+        if (settings.lang === 'zh-HK' && Array.from(text).length === 1 && CANTONESE_TTS_OVERRIDES[text]) {
+          return CANTONESE_TTS_OVERRIDES[text];
+        }
+        return text;
+      }
+
       let speakSafetyTimer = null;
       function speakText(text, onStateChange) {
         if (!('speechSynthesis' in window)) {
@@ -2432,7 +2581,8 @@
           }
         } catch (e) {}
 
-        const utter = new SpeechSynthesisUtterance(text);
+        const spoken = getSpokenText(text);
+        const utter = new SpeechSynthesisUtterance(spoken);
         utter.lang = settings.lang || 'zh-HK';
         utter.rate = Number(settings.rate) || 0.82;
         utter.pitch = 1.0;
@@ -3448,6 +3598,11 @@
         $('settings-sync-now').addEventListener('click', () => {
           syncWithCloud({ push: syncMeta.pendingSync, manual: true });
         });
+
+        // Unlock HTML5 audio on first user tap so iOS Safari plays SFX reliably (including after TTS & finish timer)
+        document.addEventListener('touchstart', unlockAudioForIOS, { once: true, passive: true });
+        document.addEventListener('pointerdown', unlockAudioForIOS, { once: true, passive: true });
+        document.addEventListener('click', unlockAudioForIOS, { once: true });
 
         // Auto-sync when coming back online or returning to the app
         window.addEventListener('online', () => {

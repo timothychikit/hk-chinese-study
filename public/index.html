@@ -1471,6 +1471,269 @@
       transform: translateX(-50%) translateY(0);
     }
 
+    .en-sub {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.78;
+      line-height: 1.15;
+    }
+
+    .en-inline {
+      font-size: 0.8em;
+      font-weight: 700;
+      opacity: 0.82;
+      margin-left: 4px;
+    }
+
+    .nav-btn {
+      flex-direction: column;
+      gap: 1px;
+      height: auto;
+      padding: 6px 10px;
+      line-height: 1.15;
+    }
+
+    .nav-btn .en-sub {
+      font-size: 10px;
+    }
+
+    /* Overview Hero Banner on Home */
+    .overview-hero {
+      width: 100%;
+      border: 2.5px solid #D9CEFF;
+      background: linear-gradient(135deg, #F6F3FF 0%, #FFF7FA 100%);
+      border-radius: 22px;
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      text-align: left;
+      box-shadow: 0 6px 0 #DFD4FF, 0 10px 22px rgba(139, 114, 232, 0.14);
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+
+    .overview-hero:active {
+      transform: translateY(3px);
+      box-shadow: 0 2px 0 #DFD4FF;
+    }
+
+    .overview-hero-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .overview-hero-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #8B72E8, #6B8EF5);
+      color: #fff;
+      font-size: 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 10px rgba(139, 114, 232, 0.28);
+    }
+
+    .overview-hero-title {
+      font-size: 17px;
+      font-weight: 900;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .overview-hero-sub {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      margin-top: 2px;
+      line-height: 1.35;
+    }
+
+    .overview-hero-cta {
+      background: var(--purple);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 8px 13px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Overview Word Wall Screen */
+    .overview-sticky-bar {
+      position: sticky;
+      top: 8px;
+      z-index: 20;
+      background: rgba(255, 253, 249, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 2px solid #D9CEFF;
+      border-radius: 20px;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 8px 20px rgba(90, 60, 120, 0.12);
+    }
+
+    .overview-echo-char {
+      width: 64px;
+      height: 64px;
+      border-radius: 18px;
+      border: 2.5px solid #F2DEC9;
+      background: #FFFDF8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-kai);
+      font-size: 42px;
+      line-height: 1;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .overview-echo-char.sans {
+      font-family: var(--font-sans-char);
+      font-weight: 700;
+    }
+
+    .overview-filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .overview-filter-pill {
+      border: 1.5px solid var(--border);
+      background: #FFFBF6;
+      color: var(--ink);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .overview-filter-pill.selected {
+      background: var(--purple);
+      border-color: var(--purple);
+      color: #fff;
+    }
+
+    .wall-section {
+      margin-bottom: 18px;
+    }
+
+    .wall-section:last-child {
+      margin-bottom: 0;
+    }
+
+    .wall-section-head {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--ink-soft);
+      margin: 0 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px dashed var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wall-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(68px, 1fr));
+      gap: 9px;
+    }
+
+    .wall-tile {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFBF5 100%);
+      border: 2px solid #F1DFCE;
+      border-radius: 18px;
+      box-shadow: 0 4px 0 #E6D4C2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-kai);
+      font-size: 36px;
+      line-height: 1;
+      color: var(--ink);
+      cursor: pointer;
+      user-select: none;
+      padding-bottom: 4px;
+      transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .wall-tile.sans {
+      font-family: var(--font-sans-char);
+      font-weight: 700;
+    }
+
+    .wall-tile.grid-on::before,
+    .wall-tile.grid-on::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+    }
+
+    .wall-tile.grid-on::before {
+      top: 8px;
+      bottom: 8px;
+      left: 50%;
+      border-left: 1px dashed rgba(242, 198, 174, 0.6);
+    }
+
+    .wall-tile.grid-on::after {
+      left: 8px;
+      right: 8px;
+      top: 50%;
+      border-top: 1px dashed rgba(242, 198, 174, 0.6);
+    }
+
+    .wall-tile:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 #E6D4C2;
+    }
+
+    .wall-tile.active-tile {
+      background: var(--blue-bg);
+      border-color: var(--blue);
+      box-shadow: 0 4px 0 var(--blue-dark);
+      transform: scale(1.05);
+    }
+
+    .wall-tile.is-mistake {
+      border-color: #FFB4B4;
+      background: linear-gradient(180deg, #FFFDFD 0%, #FFF2F2 100%);
+    }
+
+    .wall-tile .tile-char {
+      position: relative;
+      z-index: 1;
+    }
+
+    .wall-tile .tile-spk {
+      position: absolute;
+      bottom: 3px;
+      right: 5px;
+      font-size: 10px;
+      line-height: 1;
+      opacity: 0.55;
+      z-index: 1;
+    }
+
     /* Confetti Layer */
     #confetti-layer {
       position: fixed;
@@ -1499,11 +1762,16 @@
     @media (max-width: 520px) {
       .app-shell { padding: 12px 12px 24px; }
       .panel { padding: 16px; }
-      .brand-title { font-size: 17px; }
+      .brand-title { font-size: 16px; }
       .icon-btn { padding: 0 9px; font-size: 13px; height: 38px; }
+      .nav-btn { height: auto; padding: 5px 8px; }
       .judge-btn { padding: 17px 12px; font-size: 18px; }
       .kbd-hint { display: none; }
       .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+      .wall-grid { grid-template-columns: repeat(auto-fill, minmax(60px, 1fr)); gap: 8px; }
+      .wall-tile { font-size: 32px; }
+      .overview-hero { padding: 13px 14px; }
+      .overview-hero-cta { padding: 7px 10px; font-size: 12px; }
     }
   </style>
 </head>
@@ -1513,131 +1781,143 @@
   <div class="app-shell">
     <!-- Top Bar -->
     <header class="topbar">
-      <div class="brand" id="brand-home" title="返回主頁">
+      <div class="brand" id="brand-home" title="返回主頁 / Home">
         <div class="brand-icon">字</div>
         <div>
-          <div class="brand-title">認字小樂園</div>
+          <div class="brand-title">認字小樂園 <span class="en-inline" style="font-size:12px;color:var(--ink-soft);">Word Fun</span></div>
           <div class="brand-sub">
-            <button type="button" class="offline-pill" id="sync-pill" title="按此立即與雲端同步">⚡ 離線／雲端同步</button>
+            <button type="button" class="offline-pill" id="sync-pill" title="按此立即與雲端同步 / Tap to Sync">⚡ 離線／雲端 · Sync</button>
           </div>
         </div>
       </div>
       <div class="topbar-actions">
-        <button class="icon-btn" id="nav-stats-btn" type="button" title="查看學習統計及過去成績">📊 統計</button>
-        <button class="icon-btn" id="nav-bank-btn" type="button" title="輸入或修改字庫">📝 字庫</button>
-        <button class="icon-btn" id="nav-settings-btn" type="button" title="語音與顯示設定">⚙️ 設定</button>
+        <button class="icon-btn nav-btn" id="nav-stats-btn" type="button" title="學習統計 / Stats"><span>📊 統計</span><span class="en-sub">Stats</span></button>
+        <button class="icon-btn nav-btn" id="nav-bank-btn" type="button" title="輸入字庫 / Word Bank"><span>📝 字庫</span><span class="en-sub">Words</span></button>
+        <button class="icon-btn nav-btn" id="nav-settings-btn" type="button" title="設定 / Settings"><span>⚙️ 設定</span><span class="en-sub">Setup</span></button>
       </div>
     </header>
 
     <!-- SCREEN 1: HOME -->
     <main id="screen-home" class="screen active">
       <section class="stats-strip">
-        <div class="stat-tile" id="tile-total" title="按此管理字庫">
+        <div class="stat-tile" id="tile-total" title="按此管理字庫 / Edit Word Bank">
           <div class="stat-num pink" id="home-total-count">0</div>
-          <div class="stat-label">📚 字庫總數</div>
+          <div class="stat-label">📚 字庫總數<span class="en-sub">Total Words</span></div>
         </div>
-        <div class="stat-tile" id="tile-mistakes" title="按此重溫錯字">
+        <div class="stat-tile" id="tile-mistakes" title="按此重溫錯字 / Practice Mistakes">
           <div class="stat-num red" id="home-mistake-count">0</div>
-          <div class="stat-label">🎯 待重溫錯字</div>
+          <div class="stat-label">🎯 待重溫錯字<span class="en-sub">To Review</span></div>
         </div>
-        <div class="stat-tile" id="tile-sessions" title="查看最近紀錄">
+        <div class="stat-tile" id="tile-sessions" title="查看紀錄 / View Stats">
           <div class="stat-num green" id="home-session-count">0</div>
-          <div class="stat-label">⭐ 完成次數</div>
+          <div class="stat-label">⭐ 完成次數<span class="en-sub">Sessions</span></div>
         </div>
       </section>
 
+      <!-- Quick Entry: Overview / Word Wall Mode (Not a game, tap any character to hear!) -->
+      <button class="overview-hero" id="open-overview-btn" type="button">
+        <div class="overview-hero-left">
+          <div class="overview-hero-icon">📖</div>
+          <div>
+            <div class="overview-hero-title">全部字卡總覽 · Word Wall</div>
+            <div class="overview-hero-sub">一頁睇晒所有字，按任何字即讀出來！<br />See all words on one page — tap any word to listen!</div>
+          </div>
+        </div>
+        <span class="overview-hero-cta">打開 Open →</span>
+      </button>
+
       <section class="panel">
         <div class="panel-title">
-          <span>🎮 開始溫習</span>
-          <button class="icon-btn" id="quick-bank-btn" type="button" style="height:34px;font-size:13px;">一次過入字 →</button>
+          <span>🎮 開始遊戲 <span class="en-inline">Play Game</span></span>
+          <button class="icon-btn" id="quick-bank-btn" type="button" style="height:34px;font-size:12px;">入字 Edit Words →</button>
         </div>
 
         <div class="mode-tabs" role="tablist">
-          <button class="mode-tab active" id="tab-batch" type="button" role="tab">📦 分組集中練習</button>
-          <button class="mode-tab" id="tab-random" type="button" role="tab">🎲 全部隨機抽考</button>
+          <button class="mode-tab active" id="tab-batch" type="button" role="tab">📦 分組練習<span class="en-sub">By Group</span></button>
+          <button class="mode-tab" id="tab-random" type="button" role="tab">🎲 全部隨機<span class="en-sub">All Random</span></button>
         </div>
 
-        <p class="section-label" style="margin-bottom:6px;">揀選玩法：</p>
+        <p class="section-label" style="margin-bottom:6px;">揀選玩法 · Choose Game Mode:</p>
         <div class="play-style-row" id="play-style-row">
           <button class="play-style-card selected" id="style-read-btn" type="button" data-style="read">
             <strong>🗣️ 睇字讀出來</strong>
-            <span>小朋友讀 · 家長按對錯</span>
+            <span>Read Aloud · 家長按對錯</span>
           </button>
           <button class="play-style-card" id="style-listen-btn" type="button" data-style="listen">
             <strong>🎧 聽聲搵字（4選1）</strong>
-            <span>自動計分 · 可自己獨立玩</span>
+            <span>Listen &amp; Pick · Play solo!</span>
           </button>
         </div>
 
         <!-- Mode A: Batch Practice (5 batches OR 9 sheets) -->
         <div id="mode-panel-batch">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
-            <p class="section-label" style="margin:0;">分組方式：</p>
+            <p class="section-label" style="margin:0;">分組方式 · Group by:</p>
             <div class="split-toggle" id="home-split-toggle">
-              <button class="split-btn active" type="button" data-split="5">📦 分 5 份</button>
-              <button class="split-btn" type="button" data-split="9">📑 生字表 1–9</button>
+              <button class="split-btn active" type="button" data-split="5">📦 分 5 份 · 5 Batches</button>
+              <button class="split-btn" type="button" data-split="9">📑 生字表 1–9 · 9 Sheets</button>
             </div>
           </div>
           <div class="batch-grid" id="batch-grid"></div>
 
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
             <div class="pill-group" id="batch-count-pills" style="margin-bottom:0;">
-              <button class="pill selected" type="button" data-bcount="all" id="bpill-all">全部這一份</button>
-              <button class="pill" type="button" data-bcount="10">抽 10 字</button>
-              <button class="pill" type="button" data-bcount="20">抽 20 字</button>
+              <button class="pill selected" type="button" data-bcount="all" id="bpill-all">全部 All</button>
+              <button class="pill" type="button" data-bcount="10">10 字</button>
+              <button class="pill" type="button" data-bcount="20">20 字</button>
             </div>
-            <button class="icon-btn" id="toggle-batch-preview-btn" type="button" style="height:34px;font-size:13px;">👀 查看本組生字</button>
+            <button class="icon-btn" id="toggle-batch-preview-btn" type="button" style="height:34px;font-size:12px;">👀 預覽 Preview</button>
           </div>
 
           <div class="batch-preview-drawer" id="batch-preview-drawer">
             <div style="font-size:13px;font-weight:700;color:var(--ink-soft);margin-bottom:8px;" id="batch-preview-title">
-              第 1 份生字（按任何一個字可先聽發音）：
+              生字預覽（按字試聽） · Tap any word to listen:
             </div>
             <div class="char-chips" id="batch-preview-chips"></div>
           </div>
 
           <div class="action-stack">
             <button class="btn btn-primary btn-full" id="start-batch-btn" type="button">
-              <span>✨ 開始練習第 1 份！</span>
+              <span>✨ 開始練習！ · Start!</span>
             </button>
           </div>
         </div>
 
         <!-- Mode B: All Random -->
         <div id="mode-panel-random" style="display:none;">
-          <p class="section-label">從全部字庫隨機抽考：</p>
+          <p class="section-label">從全部字庫隨機抽考 · Pick how many words:</p>
           <div class="pill-group" id="count-pills">
             <button class="pill" type="button" data-count="10">10 字</button>
             <button class="pill selected" type="button" data-count="20">20 字</button>
             <button class="pill" type="button" data-count="30">30 字</button>
             <button class="pill" type="button" data-count="50">50 字</button>
-            <button class="pill" type="button" data-count="all" id="pill-all">全部字庫</button>
+            <button class="pill" type="button" data-count="all" id="pill-all">全部 All</button>
           </div>
 
           <div class="action-stack">
             <button class="btn btn-primary btn-full" id="start-game-btn" type="button">
-              ✨ 開始隨機認字！
+              ✨ 開始隨機認字！ · Start Quiz!
             </button>
           </div>
         </div>
 
         <div class="action-stack" style="margin-top:12px;">
           <button class="btn btn-yellow btn-full" id="start-mistakes-btn" type="button" style="display:none;">
-            <span>🎯 專攻錯字本（<span id="btn-mistake-num">0</span> 個字）</span>
+            <span>🎯 專攻錯字本 · Practice Mistakes (<span id="btn-mistake-num">0</span>)</span>
           </button>
         </div>
 
         <div class="voice-bar">
           <div style="font-size:13px;font-weight:700;color:var(--ink-soft);">
-            🔊 發音：<strong id="home-voice-summary" style="color:var(--ink);">廣東話 (香港)</strong>
+            🔊 發音 Voice：<strong id="home-voice-summary" style="color:var(--ink);">廣東話 (香港)</strong>
           </div>
           <div style="display:flex;gap:8px;">
-            <button class="icon-btn" id="quick-lang-toggle" type="button" style="height:34px;font-size:13px;">切換廣東話/普通話</button>
-            <button class="icon-btn" id="quick-test-voice" type="button" style="height:34px;font-size:13px;">🔊 試聽</button>
+            <button class="icon-btn" id="quick-lang-toggle" type="button" style="height:34px;font-size:12px;">切換語言 · Lang</button>
+            <button class="icon-btn" id="quick-test-voice" type="button" style="height:34px;font-size:12px;">🔊 試聽 · Test</button>
           </div>
         </div>
         <div id="home-voice-warn" class="tip-box" style="display:none;margin-top:12px;background:#FFF4E5;border-color:#FFD59E;color:#7A4400;">
-          <strong>⚠️ 未偵測到廣東話語音：</strong>目前瀏覽器未有廣東話聲音檔，可能會改用普通話讀出。<br />
+          <strong>⚠️ 未偵測到廣東話語音 (No Cantonese Voice Detected)：</strong>目前瀏覽器未有廣東話聲音檔，可能會改用普通話讀出。<br />
           • <strong>MacBook / iPhone</strong>：打開「設定 → 輔助使用 → 語音內容／朗讀內容 → 聲音 → 中文（香港）」，下載 <strong>「善怡 Sinji」</strong> 後重開瀏覽器。<br />
           • <strong>Samsung / Android 平板</strong>：「設定 → 一般管理 → 文字轉語音（Text-to-speech）」，揀選 <strong>Samsung TTS（Chinese Hong Kong）</strong> 或 <strong>Google 語音服務（粵語香港）</strong>，確認已下載語音資料後重開瀏覽器。
         </div>
@@ -1645,8 +1925,8 @@
 
       <section class="panel" id="history-panel" style="display:none;">
         <div class="panel-title">
-          <span>🏆 最近溫習紀錄</span>
-          <button class="icon-btn" id="home-open-stats-btn" type="button" style="height:32px;font-size:12px;">完整統計圖表 →</button>
+          <span>🏆 最近紀錄 <span class="en-inline">Recent</span></span>
+          <button class="icon-btn" id="home-open-stats-btn" type="button" style="height:32px;font-size:12px;">完整統計 Full Stats →</button>
         </div>
         <div class="history-list" id="history-list"></div>
       </section>
@@ -1655,10 +1935,10 @@
     <!-- SCREEN 2: GAMEPLAY -->
     <section id="screen-game" class="screen">
       <div class="game-header">
-        <button class="icon-btn" id="game-home-btn" type="button">← 返回</button>
+        <button class="icon-btn" id="game-home-btn" type="button">← 返回 Back</button>
         <div class="progress-wrap">
           <div class="progress-meta">
-            <span id="progress-text">第 1 / 20 題</span>
+            <span id="progress-text">1 / 20</span>
             <span class="live-tally">
               <span class="tally-ok">✅ <span id="live-correct">0</span></span>
               <span class="tally-no">❌ <span id="live-wrong">0</span></span>
@@ -1668,29 +1948,29 @@
             <div class="progress-fill" id="progress-fill"></div>
           </div>
         </div>
-        <button class="icon-btn" id="game-finish-early-btn" type="button" title="提早睇總結">結算</button>
+        <button class="icon-btn" id="game-finish-early-btn" type="button" title="提早結算 / Finish Now">結算 Done</button>
       </div>
 
       <!-- Stage A: Read-Aloud Flashcard Mode -->
       <div class="card-stage" id="read-stage">
         <div class="flashcard grid-on" id="flashcard">
-          <div class="card-badge" id="mistake-badge">🎯 錯字重溫</div>
+          <div class="card-badge" id="mistake-badge">🎯 錯字 Review</div>
           <div class="char-display" id="char-display">字</div>
           <div class="card-feedback-stamp" id="feedback-stamp"></div>
         </div>
 
         <button class="btn btn-blue speak-btn" id="speak-btn" type="button">
-          🔊 讀出個字
+          🔊 讀出個字 · Listen
         </button>
 
         <div class="judge-row">
           <button class="btn btn-red judge-btn" id="btn-wrong" type="button">
             <span>❌ 讀錯 / 唔識</span>
-            <span class="judge-sub">記低遲啲再溫</span>
+            <span class="judge-sub">Wrong · Try again later</span>
           </button>
           <button class="btn btn-green judge-btn" id="btn-correct" type="button">
             <span>✅ 讀啱咗！</span>
-            <span class="judge-sub">好叻女呀</span>
+            <span class="judge-sub">Correct! Great job!</span>
           </button>
         </div>
       </div>
@@ -1699,64 +1979,64 @@
       <div class="listen-stage" id="listen-stage">
         <div class="listen-prompt-box">
           <button class="btn btn-blue speak-btn" id="listen-speak-btn" type="button">
-            🔊 再聽一次發音
+            🔊 再聽一次 · Listen Again
           </button>
-          <p class="listen-hint" id="listen-hint">聽清楚廣東話發音，點揀下面正確嘅字！</p>
+          <p class="listen-hint" id="listen-hint">聽清楚發音，點揀下面正確嘅字！ · Listen &amp; tap the right word!</p>
         </div>
         <div class="listen-grid" id="listen-grid"></div>
       </div>
 
       <div class="game-footer">
-        <button class="btn btn-soft" id="btn-undo" type="button" disabled>↩️ 撤銷上一題</button>
-        <button class="btn btn-soft" id="btn-toggle-font" type="button">字體：楷體</button>
+        <button class="btn btn-soft" id="btn-undo" type="button" disabled>↩️ 撤銷 Undo</button>
+        <button class="btn btn-soft" id="btn-toggle-font" type="button">字體 Font：楷體</button>
       </div>
-      <div class="kbd-hint" id="kbd-hint">電腦快捷鍵：空白鍵 讀出個字 ｜ ← 讀錯 ｜ → 讀啱</div>
+      <div class="kbd-hint" id="kbd-hint">快捷鍵 Shortcuts: Space Listen ｜ ← Wrong ｜ → Correct</div>
     </section>
 
     <!-- SCREEN 3: SUMMARY -->
     <section id="screen-summary" class="screen">
       <div class="panel trophy-card">
         <div class="stars-row" id="summary-stars">⭐⭐⭐</div>
-        <h2 class="summary-headline" id="summary-headline">好叻女！完成溫習啦！</h2>
+        <h2 class="summary-headline" id="summary-headline">好叻女！Great Job!</h2>
         <p class="summary-sub" id="summary-sub">今次一共溫咗 20 個字</p>
         <div class="summary-grid">
           <div class="summary-box">
             <div class="big" style="color:var(--green-dark);" id="sum-correct">0</div>
-            <div class="lbl">✅ 答對</div>
+            <div class="lbl">✅ 答對<span class="en-sub">Correct</span></div>
           </div>
           <div class="summary-box">
             <div class="big" style="color:var(--red-dark);" id="sum-wrong">0</div>
-            <div class="lbl">❌ 答錯</div>
+            <div class="lbl">❌ 答錯<span class="en-sub">Wrong</span></div>
           </div>
           <div class="summary-box">
             <div class="big" style="color:var(--purple);" id="sum-rate">0%</div>
-            <div class="lbl">🎯 準確率</div>
+            <div class="lbl">🎯 準確率<span class="en-sub">Score</span></div>
           </div>
         </div>
       </div>
 
       <div class="action-stack">
         <button class="btn btn-yellow btn-full" id="sum-retry-wrong-btn" type="button" style="display:none;">
-          <span>🔁 立即重溫今次答錯的字（<span id="sum-retry-count">0</span> 個）</span>
+          <span>🔁 重溫今次錯字 · Retry Mistakes (<span id="sum-retry-count">0</span>)</span>
         </button>
         <div class="action-row">
-          <button class="btn btn-primary" id="sum-play-again-btn" type="button">🎮 再玩一次</button>
-          <button class="btn btn-soft" id="sum-home-btn" type="button" style="font-size:17px;">🏠 返回主頁</button>
+          <button class="btn btn-primary" id="sum-play-again-btn" type="button">🎮 再玩一次 · Play Again</button>
+          <button class="btn btn-soft" id="sum-home-btn" type="button" style="font-size:16px;">🏠 主頁 · Home</button>
         </div>
       </div>
 
       <div class="panel" id="sum-wrong-panel" style="display:none;">
         <div class="panel-title">
-          <span>❌ 答錯的字（按個字可以讀出來）</span>
-          <span class="count-badge" style="background:var(--red-bg);color:var(--red-dark);" id="sum-wrong-badge">0 個</span>
+          <span>❌ 答錯的字（按字可讀）<span class="en-sub" style="text-align:left;">Missed Words — Tap any word to listen</span></span>
+          <span class="count-badge" style="background:var(--red-bg);color:var(--red-dark);" id="sum-wrong-badge">0</span>
         </div>
         <div class="char-chips" id="sum-wrong-chips"></div>
       </div>
 
       <div class="panel" id="sum-correct-panel" style="display:none;">
         <div class="panel-title">
-          <span>✅ 答對的字（按個字都可以再聽）</span>
-          <span class="count-badge" style="background:var(--green-bg);color:var(--green-dark);" id="sum-correct-badge">0 個</span>
+          <span>✅ 答對的字（按字可聽）<span class="en-sub" style="text-align:left;">Correct Words — Tap to listen</span></span>
+          <span class="count-badge" style="background:var(--green-bg);color:var(--green-dark);" id="sum-correct-badge">0</span>
         </div>
         <div class="char-chips" id="sum-correct-chips"></div>
       </div>
@@ -1766,40 +2046,41 @@
     <section id="screen-bank" class="screen">
       <div class="panel">
         <div class="panel-title">
-          <span>📝 一次過輸入中文單字</span>
-          <button class="icon-btn" id="bank-back-btn" type="button" style="height:34px;font-size:13px;">← 返回</button>
+          <span>📝 一次過輸入中文單字 <span class="en-inline">Word Bank</span></span>
+          <button class="icon-btn" id="bank-back-btn" type="button" style="height:34px;font-size:13px;">← 返回 Back</button>
         </div>
 
         <p class="section-label" style="margin-bottom:10px;">
-          直接貼上晒約 216 個中文單字就得！無論中間有無空格、逗號、換行或者編號，系統都會自動幫你抽出每一個單字並去除重複。
+          直接貼上全部中文單字即可（自動抽出單字並去重）。<br />
+          <span style="font-size:12px;opacity:0.85;">Paste all Chinese characters at once — spaces, commas &amp; duplicates are cleaned automatically.</span>
         </p>
 
         <textarea
           id="word-input"
           class="word-textarea"
-          placeholder="例如貼上：&#10;大小多少上下左右日月水火木山石田土人手口目耳&#10;或者：天、地、人、你、我、他..."
+          placeholder="例如貼上 / Paste characters here..."
           spellcheck="false"
         ></textarea>
 
         <div class="parse-bar">
-          <span class="count-badge" id="parse-count-badge">已辨識 0 個單字</span>
+          <span class="count-badge" id="parse-count-badge">已辨識 0 個單字 · 0 words</span>
           <span id="parse-dup-note" style="font-size:13px;color:var(--ink-soft);"></span>
         </div>
 
         <div class="action-row" style="margin-bottom:10px;">
-          <button class="btn btn-green" id="save-bank-btn" type="button">💾 儲存字庫</button>
-          <button class="btn btn-soft" id="clear-input-btn" type="button">🗑️ 清空文字框</button>
+          <button class="btn btn-green" id="save-bank-btn" type="button">💾 儲存 Save</button>
+          <button class="btn btn-soft" id="clear-input-btn" type="button">🗑️ 清空 Clear</button>
         </div>
 
         <div style="display:flex;flex-wrap:wrap;gap:8px;">
-          <button class="icon-btn" id="copy-bank-btn" type="button" style="height:36px;font-size:13px;">📋 複製字庫備份</button>
-          <button class="icon-btn" id="load-sample-btn" type="button" style="height:36px;font-size:13px;">📚 還原內置 216 字</button>
-          <button class="icon-btn" id="clear-mistakes-btn" type="button" style="height:36px;font-size:13px;">🧹 清空錯字本</button>
+          <button class="icon-btn" id="copy-bank-btn" type="button" style="height:36px;font-size:12px;">📋 複製備份 Copy</button>
+          <button class="icon-btn" id="load-sample-btn" type="button" style="height:36px;font-size:12px;">📚 還原 216 字 Restore</button>
+          <button class="icon-btn" id="clear-mistakes-btn" type="button" style="height:36px;font-size:12px;">🧹 清空錯字本 Clear Mistakes</button>
         </div>
 
         <div class="preview-box" id="bank-preview-box">
           <div style="font-size:13px;font-weight:700;color:var(--ink-soft);margin-bottom:8px;">
-            字庫預覽（按任何一個字可試聽發音）：
+            字庫預覽（按任何字試聽） · Preview (Tap any word to listen):
           </div>
           <div class="char-chips" id="bank-preview-chips"></div>
         </div>
@@ -1810,81 +2091,81 @@
     <section id="screen-settings" class="screen">
       <div class="panel">
         <div class="panel-title">
-          <span>⚙️ 語音與遊戲設定</span>
-          <button class="icon-btn" id="settings-back-btn" type="button" style="height:34px;font-size:13px;">← 返回</button>
+          <span>⚙️ 語音與遊戲設定 <span class="en-inline">Settings</span></span>
+          <button class="icon-btn" id="settings-back-btn" type="button" style="height:34px;font-size:13px;">← 返回 Back</button>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>讀字語言</strong>
-            <span>預設使用廣東話，亦可轉普通話</span>
+            <strong>讀字語言 · Language</strong>
+            <span>預設使用廣東話 / Default: Cantonese (HK)</span>
           </div>
           <select class="select-input" id="set-lang">
-            <option value="zh-HK">廣東話 (香港)</option>
-            <option value="zh-TW">國語 (台灣)</option>
-            <option value="zh-CN">普通話 (中國)</option>
+            <option value="zh-HK">廣東話 Cantonese (HK)</option>
+            <option value="zh-TW">國語 Mandarin (TW)</option>
+            <option value="zh-CN">普通話 Mandarin (CN)</option>
           </select>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>語音聲音</strong>
-            <span>自動選取裝置離線語音</span>
+            <strong>語音聲音 · Voice</strong>
+            <span>自動選取離線語音 / Auto offline voice</span>
           </div>
           <select class="select-input" id="set-voice">
-            <option value="">自動選擇最佳聲音</option>
+            <option value="">自動選擇 Auto</option>
           </select>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>朗讀速度</strong>
-            <span>教小朋友認字建議用「稍慢」</span>
+            <strong>朗讀速度 · Speed</strong>
+            <span>建議用「稍慢」 / Recommended: Slightly slow</span>
           </div>
           <select class="select-input" id="set-rate">
-            <option value="0.65">很慢 (0.65x)</option>
-            <option value="0.82">稍慢 (0.82x · 推薦)</option>
-            <option value="1.0">正常 (1.0x)</option>
+            <option value="0.65">很慢 Very Slow (0.65x)</option>
+            <option value="0.82">稍慢 Clear (0.82x)</option>
+            <option value="1.0">正常 Normal (1.0x)</option>
           </select>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>顯示字體</strong>
-            <span>楷體貼近學校課本筆畫</span>
+            <strong>顯示字體 · Font Style</strong>
+            <span>楷體貼近課本 / Kai textbook style</span>
           </div>
           <select class="select-input" id="set-font">
-            <option value="kai">楷體（推薦）</option>
-            <option value="sans">黑體</option>
+            <option value="kai">楷體 Kai (推薦)</option>
+            <option value="sans">黑體 Sans</option>
           </select>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>田字格底線</strong>
-            <span>字卡背景顯示虛線田字格</span>
+            <strong>田字格底線 · Grid Lines</strong>
+            <span>字卡虛線格 / Card guide lines</span>
           </div>
           <select class="select-input" id="set-grid">
-            <option value="on">顯示</option>
-            <option value="off">隱藏</option>
+            <option value="on">顯示 Show</option>
+            <option value="off">隱藏 Hide</option>
           </select>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>答題音效</strong>
-            <span>答對答錯時播放輕快提示音</span>
+            <strong>答題音效 · Sound Effects</strong>
+            <span>答對答錯提示音 / Chimes on answer</span>
           </div>
           <select class="select-input" id="set-sfx">
-            <option value="on">開啟</option>
-            <option value="off">靜音</option>
+            <option value="on">開啟 On</option>
+            <option value="off">靜音 Off</option>
           </select>
         </div>
 
         <div class="setting-row">
           <div class="setting-info">
-            <strong>☁️ 雲端同步代碼</strong>
-            <span>iPhone 與平板填同一代碼即可自動同步字庫與成績</span>
+            <strong>☁️ 雲端同步代碼 · Sync Code</strong>
+            <span>多部裝置填同一代碼自動同步 / Use same code across devices</span>
           </div>
           <input
             type="text"
@@ -1898,19 +2179,20 @@
 
         <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
           <button class="btn btn-blue" id="settings-test-voice" type="button" style="flex:1;padding:12px 16px;font-size:15px;">
-            🔊 試聽發音（爸、媽、大、小）
+            🔊 試聽發音 · Test Voice
           </button>
           <button class="btn btn-green" id="settings-sync-now" type="button" style="flex:1;padding:12px 16px;font-size:15px;">
-            🔄 立即雲端同步
+            🔄 立即同步 · Sync Now
           </button>
         </div>
 
         <div id="settings-voice-status" class="tip-box" style="margin-top:12px;display:none;"></div>
 
         <div style="margin-top:16px;padding-top:14px;border-top:2px dashed var(--border);">
-          <div style="font-size:15px;font-weight:800;margin-bottom:4px;">🗣️ 自訂廣東話多音字讀音（雲端同步）</div>
+          <div style="font-size:15px;font-weight:800;margin-bottom:4px;">🗣️ 自訂廣東話多音字讀音 · Pronunciation Fixes</div>
           <div style="font-size:12px;color:var(--ink-soft);margin-bottom:8px;">
-            如某個多音字單獨讀唔啱心水（例如「什」讀咗「雜」），每行填 <code>原字=同音字</code>，畫面照顯示原字但會用同音字發音：
+            每行填 <code>原字=同音字</code>（如 <code>什=甚</code>），雲端同步到所有裝置。<br />
+            Map one character per line (e.g. <code>什=甚</code>) to fix Cantonese polyphone reading.
           </div>
           <textarea
             id="set-pronounce-input"
@@ -1920,20 +2202,20 @@
           ></textarea>
           <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;">
             <div style="display:flex;flex-wrap:wrap;gap:6px;" id="pronounce-chips"></div>
-            <button class="btn btn-soft" id="save-pronounce-btn" type="button" style="padding:9px 14px;font-size:14px;">💾 儲存讀音修正</button>
+            <button class="btn btn-soft" id="save-pronounce-btn" type="button" style="padding:9px 14px;font-size:13px;">💾 儲存修正 Save</button>
           </div>
         </div>
 
         <details style="margin-top:12px;font-size:13px;color:var(--ink-soft);">
-          <summary style="cursor:pointer;font-weight:700;padding:4px 0;">🔍 檢查此裝置偵測到的所有中文／粵語聲音</summary>
+          <summary style="cursor:pointer;font-weight:700;padding:4px 0;">🔍 檢查裝置偵測到的中文／粵語聲音 · Check Device Voices</summary>
           <div id="settings-voice-debug" style="margin-top:8px;padding:10px;background:#FFFBF6;border:1.5px solid var(--border);border-radius:12px;line-height:1.7;word-break:break-word;"></div>
         </details>
 
         <div class="tip-box" style="margin-top:14px;">
-          <strong>💡 各裝置離線廣東話設定（只需做一次）：</strong><br />
+          <strong>💡 各裝置離線廣東話設定（Offline Cantonese Tips）：</strong><br />
           1. <strong>iPhone / iPad</strong>：「設定 → 輔助使用 → 語音內容 → 聲音 → 中文（香港）」下載 <strong>Sinji（善怡）</strong>。<br />
-          2. <strong>Samsung Android 平板（如 Galaxy Tab）</strong>：「設定 → 一般管理 → 文字轉語音輸出」，確保首選引擎已設為 <strong>Samsung TTS（Chinese Hong Kong）</strong> 或 <strong>Google 語音服務（粵語香港）</strong> 並已下載語音資料，改完後重開瀏覽器即可。<br />
-          3. <strong>MacBook</strong>：「系統設定 → 輔助使用 → 朗讀內容 → 系統聲音 → 管理聲音」下載「中文（香港）<strong>善怡 Sinji</strong>」。
+          2. <strong>Samsung Android 平板（Galaxy Tab）</strong>：「Settings → General management → Text-to-speech」，確認 <strong>Samsung TTS（Chinese Hong Kong）</strong> 或 <strong>Google TTS（Cantonese HK）</strong> 已下載。<br />
+          3. <strong>MacBook</strong>：「系統設定 → 輔助使用 → 朗讀內容 → 系統聲音 → 管理聲音」下載 <strong>善怡 Sinji</strong>。
         </div>
       </div>
     </section>
@@ -1942,44 +2224,44 @@
     <section id="screen-stats" class="screen">
       <div class="panel">
         <div class="panel-title">
-          <span>📊 學習成績統計</span>
-          <button class="icon-btn" id="stats-back-btn" type="button" style="height:34px;font-size:13px;">← 返回</button>
+          <span>📊 學習成績統計 <span class="en-inline">Statistics</span></span>
+          <button class="icon-btn" id="stats-back-btn" type="button" style="height:34px;font-size:13px;">← 返回 Back</button>
         </div>
 
         <div class="kpi-grid">
           <div class="kpi-box">
             <div class="kpi-val" style="color:var(--primary-dark);" id="stat-total-sessions">0</div>
-            <div class="kpi-lbl">溫習次數</div>
+            <div class="kpi-lbl">溫習次數<span class="en-sub">Sessions</span></div>
           </div>
           <div class="kpi-box">
             <div class="kpi-val" style="color:var(--blue-dark);" id="stat-total-chars">0</div>
-            <div class="kpi-lbl">累計字次</div>
+            <div class="kpi-lbl">累計字次<span class="en-sub">Words Studied</span></div>
           </div>
           <div class="kpi-box">
             <div class="kpi-val" style="color:var(--green-dark);" id="stat-avg-rate">-</div>
-            <div class="kpi-lbl">平均準確率</div>
+            <div class="kpi-lbl">平均準確率<span class="en-sub">Avg Score</span></div>
           </div>
           <div class="kpi-box">
             <div class="kpi-val" style="color:var(--purple);" id="stat-best-rate">-</div>
-            <div class="kpi-lbl">最高成績</div>
+            <div class="kpi-lbl">最高成績<span class="en-sub">Best Score</span></div>
           </div>
         </div>
       </div>
 
       <div class="panel">
         <div class="panel-title">
-          <span>📈 過去成績走勢（最近 10 次）</span>
-          <span style="font-size:12px;font-weight:700;color:var(--ink-muted);">按柱形可看詳情</span>
+          <span>📈 過去成績走勢 <span class="en-inline">Last 10 Sessions</span></span>
+          <span style="font-size:11px;font-weight:700;color:var(--ink-muted);">按柱形看詳情 · Tap bar</span>
         </div>
         <div id="stats-trend-wrap"></div>
       </div>
 
       <div class="panel">
         <div class="panel-title">
-          <span>📦 分組練習進度</span>
+          <span>📦 分組練習進度 <span class="en-inline">Group Progress</span></span>
           <div class="split-toggle" id="stats-split-toggle">
-            <button class="split-btn active" type="button" data-split="5">分 5 份</button>
-            <button class="split-btn" type="button" data-split="9">生字表 1–9</button>
+            <button class="split-btn active" type="button" data-split="5">分 5 份 · 5</button>
+            <button class="split-btn" type="button" data-split="9">生字表 · 9</button>
           </div>
         </div>
         <div class="batch-stat-list" id="stats-batch-list"></div>
@@ -1987,18 +2269,55 @@
 
       <div class="panel" id="stats-tricky-panel" style="display:none;">
         <div class="panel-title">
-          <span>🔥 最常答錯的字（按字可讀出）</span>
-          <button class="icon-btn" id="stats-practice-tricky-btn" type="button" style="height:32px;font-size:12px;">🎯 立即重溫</button>
+          <span>🔥 最常答錯的字 <span class="en-inline">Tricky Words</span></span>
+          <button class="icon-btn" id="stats-practice-tricky-btn" type="button" style="height:32px;font-size:12px;">🎯 重溫 Practice</button>
         </div>
         <div class="tricky-chip-wrap" id="stats-tricky-chips"></div>
       </div>
 
       <div class="panel">
         <div class="panel-title">
-          <span>📋 過去每次詳細成績</span>
-          <button class="icon-btn" id="clear-stats-btn" type="button" style="height:32px;font-size:12px;">🗑️ 清除紀錄</button>
+          <span>📋 過去每次詳細成績 <span class="en-inline">History</span></span>
+          <button class="icon-btn" id="clear-stats-btn" type="button" style="height:32px;font-size:12px;">🗑️ 清除 Clear</button>
         </div>
         <div class="history-list" id="stats-history-list"></div>
+      </div>
+    </section>
+
+    <!-- SCREEN 7: OVERVIEW / WORD WALL (Not a game — tap any character to listen!) -->
+    <section id="screen-overview" class="screen">
+      <div class="game-header">
+        <button class="icon-btn" id="overview-back-btn" type="button">← 返回 Back</button>
+        <div style="text-align:center;flex:1;">
+          <div style="font-size:17px;font-weight:900;line-height:1.2;">📖 全部字卡 · Word Wall</div>
+          <div style="font-size:11px;font-weight:700;color:var(--ink-soft);">Tap any character to listen!</div>
+        </div>
+        <button class="icon-btn" id="overview-font-btn" type="button" style="font-size:12px;">楷體 Kai</button>
+      </div>
+
+      <div class="overview-sticky-bar" id="overview-sticky-bar">
+        <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+          <div class="overview-echo-char" id="overview-echo-char">字</div>
+          <div style="min-width:0;">
+            <div style="font-size:14px;font-weight:900;color:var(--ink);" id="overview-echo-title">按下面任何一個字！</div>
+            <div style="font-size:12px;font-weight:700;color:var(--ink-soft);" id="overview-echo-sub">Tap any word below to hear it</div>
+          </div>
+        </div>
+        <button class="btn btn-blue" id="overview-replay-btn" type="button" style="padding:10px 14px;font-size:14px;border-radius:999px;flex-shrink:0;" disabled>
+          🔊 再聽 · Replay
+        </button>
+      </div>
+
+      <div class="panel" style="padding:16px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+          <span style="font-size:13px;font-weight:800;color:var(--ink-soft);">篩選 Filter:</span>
+          <div class="split-toggle" id="overview-split-toggle">
+            <button class="split-btn active" type="button" data-split="9">生字表 1–9 · Sheets</button>
+            <button class="split-btn" type="button" data-split="5">分 5 份 · 5 Batches</button>
+          </div>
+        </div>
+        <div class="overview-filter-row" id="overview-filter-row"></div>
+        <div id="overview-wall-container"></div>
       </div>
     </section>
   </div>
@@ -2073,6 +2392,11 @@
       let syncInFlight = false;
       let availableVoices = [];
       let batchPreviewOpen = false;
+      let overviewState = {
+        split: 9, // 9 (Sheets 1-9) or 5 (Batches 1-5)
+        filter: 'all', // 'all' | 'mistakes' | 1..9
+        lastChar: null
+      };
 
       // Active game session state
       let session = {
@@ -2132,6 +2456,10 @@
           return `表（${SHEET_NUMS[idx - 1] || idx}）`;
         }
         return `第 ${idx} 份`;
+      }
+
+      function getBatchEnLabel(splitCount, idx) {
+        return splitCount === 9 ? `Sheet ${idx}` : `Batch ${idx}`;
       }
 
       function getBatches(list, splitCount = 5) {
@@ -2281,29 +2609,29 @@
         pill.classList.remove('syncing', 'offline');
 
         if (location.protocol === 'file:' || syncStatus === 'local-only') {
-          pill.textContent = '⚡ 離線單機版';
+          pill.textContent = '⚡ 離線單機 · Local';
           return;
         }
         if (!navigator.onLine || syncStatus === 'offline') {
           pill.classList.add('offline');
-          pill.textContent = syncMeta.pendingSync ? '📴 離線（有更新待同步）' : '📴 離線遊玩中';
+          pill.textContent = syncMeta.pendingSync ? '📴 離線待同步 · Offline' : '📴 離線遊玩 · Offline';
           return;
         }
         if (syncStatus === 'syncing') {
           pill.classList.add('syncing');
-          pill.textContent = '🔄 雲端同步中...';
+          pill.textContent = '🔄 同步中 · Syncing...';
           return;
         }
         if (syncMeta.pendingSync || syncStatus === 'pending') {
           pill.classList.add('offline');
-          pill.textContent = '☁️ 待連線同步';
+          pill.textContent = '☁️ 待同步 · Pending';
           return;
         }
         if (syncStatus === 'synced') {
-          pill.textContent = '☁️ 雲端已同步';
+          pill.textContent = '☁️ 雲端已同步 · Synced';
           return;
         }
-        pill.textContent = '☁️ 離線／雲端同步';
+        pill.textContent = '☁️ 離線／雲端 · Sync';
       }
 
       function historyEntryTimestamp(item) {
@@ -2495,6 +2823,7 @@
             if ($('screen-stats').classList.contains('active')) renderStatsScreen();
             if ($('screen-bank').classList.contains('active')) renderBankScreen();
             if ($('screen-settings').classList.contains('active')) renderSettingsScreen();
+            if ($('screen-overview').classList.contains('active')) renderOverviewScreen();
           }
 
           if (pulledWords) {
@@ -2969,7 +3298,7 @@
 
       // Navigation
       function showScreen(name) {
-        ['home', 'game', 'summary', 'bank', 'settings', 'stats'].forEach(s => {
+        ['home', 'game', 'summary', 'bank', 'settings', 'stats', 'overview'].forEach(s => {
           $(`screen-${s}`).classList.toggle('active', s === name);
         });
         window.scrollTo({ top: 0, behavior: 'instant' });
@@ -2978,6 +3307,129 @@
         if (name === 'bank') renderBankScreen();
         if (name === 'settings') renderSettingsScreen();
         if (name === 'stats') renderStatsScreen();
+        if (name === 'overview') renderOverviewScreen();
+      }
+
+      // Overview / Word Wall Mode (Not a game — all words on one page, tap to listen!)
+      function selectOverviewChar(ch, tileEl) {
+        overviewState.lastChar = ch;
+        const echoChar = $('overview-echo-char');
+        echoChar.textContent = ch;
+        echoChar.classList.toggle('sans', settings.font === 'sans');
+        $('overview-echo-title').textContent = `正在讀出「${ch}」 · Speaking "${ch}"`;
+        $('overview-echo-sub').textContent = mistakes.includes(ch)
+          ? '🎯 在錯字本內 · In Mistake Bank'
+          : '再按一下任何字卡繼續聽 · Tap another word anytime';
+        $('overview-replay-btn').disabled = false;
+
+        document.querySelectorAll('#overview-wall-container .wall-tile.active-tile').forEach(el => {
+          el.classList.remove('active-tile');
+        });
+        if (tileEl) {
+          tileEl.classList.add('active-tile');
+        }
+
+        const replayBtn = $('overview-replay-btn');
+        speakText(ch, (isSpeaking) => {
+          replayBtn.classList.toggle('speaking', isSpeaking);
+          replayBtn.textContent = isSpeaking ? '🔊 讀緊...' : '🔊 再聽 · Replay';
+        });
+      }
+
+      function renderOverviewScreen() {
+        const split = overviewState.split === 5 ? 5 : 9;
+        document.querySelectorAll('#overview-split-toggle .split-btn').forEach(btn => {
+          btn.classList.toggle('active', Number(btn.getAttribute('data-split')) === split);
+        });
+
+        $('overview-font-btn').textContent = settings.font === 'kai' ? '楷體 Kai' : '黑體 Sans';
+        $('overview-echo-char').classList.toggle('sans', settings.font === 'sans');
+        if (overviewState.lastChar && words.includes(overviewState.lastChar)) {
+          $('overview-echo-char').textContent = overviewState.lastChar;
+          $('overview-replay-btn').disabled = false;
+        } else {
+          $('overview-echo-char').textContent = words[0] || '字';
+          $('overview-echo-title').textContent = '按下面任何一個字！';
+          $('overview-echo-sub').textContent = 'Tap any word below to hear it';
+          $('overview-replay-btn').disabled = true;
+        }
+
+        const batches = getBatches(words, split);
+        if (typeof overviewState.filter === 'number' && (overviewState.filter < 1 || overviewState.filter > split)) {
+          overviewState.filter = 'all';
+        }
+        if (overviewState.filter === 'mistakes' && mistakes.length === 0) {
+          overviewState.filter = 'all';
+        }
+
+        // Filter pills
+        const filterRow = $('overview-filter-row');
+        filterRow.innerHTML = '';
+
+        const makeFilterBtn = (label, value) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `overview-filter-pill ${overviewState.filter === value ? 'selected' : ''}`;
+          btn.textContent = label;
+          btn.addEventListener('click', () => {
+            overviewState.filter = value;
+            renderOverviewScreen();
+          });
+          return btn;
+        };
+
+        filterRow.appendChild(makeFilterBtn(`全部 All (${words.length})`, 'all'));
+        if (mistakes.length > 0) {
+          filterRow.appendChild(makeFilterBtn(`🎯 錯字 Mistakes (${mistakes.length})`, 'mistakes'));
+        }
+        batches.forEach(b => {
+          if (b.chars.length === 0) return;
+          const shortLbl = split === 9 ? `表${SHEET_NUMS[b.index - 1]} S${b.index}` : `第${b.index}份 B${b.index}`;
+          filterRow.appendChild(makeFilterBtn(shortLbl, b.index));
+        });
+
+        // Wall container
+        const container = $('overview-wall-container');
+        container.innerHTML = '';
+
+        if (words.length === 0) {
+          container.innerHTML = '<div class="empty-state">字庫暫時係空嘅 · No words yet</div>';
+          return;
+        }
+
+        const renderSection = (titleText, countText, chars) => {
+          const sec = document.createElement('div');
+          sec.className = 'wall-section';
+          sec.innerHTML = `<div class="wall-section-head"><span>${titleText}</span><span>${countText}</span></div>`;
+          const grid = document.createElement('div');
+          grid.className = 'wall-grid';
+          chars.forEach(ch => {
+            const tile = document.createElement('button');
+            tile.type = 'button';
+            tile.className = `wall-tile ${settings.font === 'sans' ? 'sans' : ''} ${settings.grid === 'on' ? 'grid-on' : ''} ${mistakes.includes(ch) ? 'is-mistake' : ''} ${overviewState.lastChar === ch ? 'active-tile' : ''}`;
+            tile.innerHTML = `<span class="tile-char">${ch}</span><span class="tile-spk">🔊</span>`;
+            tile.title = `按此讀出「${ch}」 / Tap to listen`;
+            tile.addEventListener('click', () => selectOverviewChar(ch, tile));
+            grid.appendChild(tile);
+          });
+          sec.appendChild(grid);
+          container.appendChild(sec);
+        };
+
+        if (overviewState.filter === 'mistakes') {
+          renderSection('🎯 待重溫錯字 · Mistakes to Review', `${mistakes.length} 字 / words`, mistakes);
+        } else if (typeof overviewState.filter === 'number') {
+          const b = batches[overviewState.filter - 1];
+          if (b && b.chars.length > 0) {
+            renderSection(`${b.label} · ${getBatchEnLabel(split, b.index)}`, `${b.chars.length} 字 / words`, b.chars);
+          }
+        } else {
+          // Show ALL characters on one page grouped cleanly into sections
+          batches.forEach(b => {
+            if (b.chars.length === 0) return;
+            renderSection(`${b.label} · ${getBatchEnLabel(split, b.index)}`, `${b.chars.length} 字`, b.chars);
+          });
+        }
       }
 
       // Language label helper
@@ -3012,7 +3464,7 @@
         $('home-mistake-count').textContent = mistakes.length;
         $('home-session-count').textContent = history.length;
 
-        $('pill-all').textContent = `全部 (${words.length} 字)`;
+        $('pill-all').textContent = `全部 All (${words.length})`;
         updateVoiceStatusUI();
 
         // Play style selector (read vs listen)
@@ -3051,13 +3503,14 @@
           card.disabled = b.chars.length === 0;
           const snippet = b.chars.slice(0, splitCount === 9 ? 4 : 5).join('') + (b.chars.length > 4 ? '…' : '');
           const bestHtml = perf.count > 0
-            ? `<div class="batch-best">已練 ${perf.count} 次 · 最高 ${perf.best}%</div>`
-            : `<div class="batch-best empty">未練習</div>`;
+            ? `<div class="batch-best">${perf.count}x · Best ${perf.best}%</div>`
+            : `<div class="batch-best empty">未練 · New</div>`;
           card.innerHTML = `
             <div class="batch-card-head">
               <span class="batch-name">${b.label}</span>
-              <span class="batch-size">${b.chars.length} 字</span>
+              <span class="batch-size">${b.chars.length}</span>
             </div>
+            <div style="font-size:11px;font-weight:700;color:var(--ink-muted);">${getBatchEnLabel(splitCount, b.index)}</div>
             <div class="batch-chars-snippet">${snippet || '（空）'}</div>
             ${bestHtml}
           `;
@@ -3071,8 +3524,8 @@
 
         // Batch round count pills
         const bSize = selectedBatchObj ? selectedBatchObj.chars.length : 0;
-        const unitLabel = splitCount === 9 ? '全部這一表' : '全部這一份';
-        $('bpill-all').textContent = `${unitLabel} (${bSize} 字)`;
+        const unitLabel = splitCount === 9 ? '全表 All' : '全份 All';
+        $('bpill-all').textContent = `${unitLabel} (${bSize})`;
         document.querySelectorAll('#batch-count-pills .pill').forEach(btn => {
           const val = btn.getAttribute('data-bcount');
           btn.classList.toggle('selected', val === String(settings.batchCount || 'all'));
@@ -3081,9 +3534,9 @@
         // Batch preview drawer
         const drawer = $('batch-preview-drawer');
         drawer.classList.toggle('open', batchPreviewOpen && bSize > 0);
-        $('toggle-batch-preview-btn').textContent = batchPreviewOpen ? '收起生字 ▲' : '👀 查看本組生字';
+        $('toggle-batch-preview-btn').textContent = batchPreviewOpen ? '收起 Hide ▲' : '👀 預覽 Preview';
         if (batchPreviewOpen && bSize > 0) {
-          $('batch-preview-title').textContent = `${selectedBatchObj.label}生字（第 ${selectedBatchObj.start}–${selectedBatchObj.end} 字，按任何字可先聽發音）：`;
+          $('batch-preview-title').textContent = `${selectedBatchObj.label} (${getBatchEnLabel(splitCount, selectedBatchObj.index)}) · 按字即讀 Tap any word:`;
           const wrap = $('batch-preview-chips');
           wrap.innerHTML = '';
           const frag = document.createDocumentFragment();
@@ -3100,13 +3553,16 @@
         const startBatchBtn = $('start-batch-btn');
         startBatchBtn.disabled = bSize === 0;
         const selLabel = selectedBatchObj ? selectedBatchObj.label : getBatchLabel(splitCount, settings.selectedBatch);
+        const selEn = getBatchEnLabel(splitCount, settings.selectedBatch);
         startBatchBtn.innerHTML = isListen
-          ? `<span>🎧 聽聲搵字 · ${selLabel}（共 ${plannedBatchCount} 字）</span>`
-          : `<span>✨ 開始練習${selLabel}！（共 ${plannedBatchCount} 字）</span>`;
+          ? `<span>🎧 聽聲搵字 · ${selLabel}<span class="en-sub" style="color:rgba(255,255,255,0.92);">Listen &amp; Pick · ${selEn} (${plannedBatchCount} words)</span></span>`
+          : `<span>✨ 開始練習${selLabel}！<span class="en-sub" style="color:rgba(255,255,255,0.92);">Start ${selEn} (${plannedBatchCount} words)</span></span>`;
 
         const startRandomBtn = $('start-game-btn');
         startRandomBtn.disabled = words.length === 0;
-        startRandomBtn.textContent = isListen ? '🎧 開始隨機聽聲搵字！' : '✨ 開始隨機認字！';
+        startRandomBtn.innerHTML = isListen
+          ? '<span>🎧 開始隨機聽聲搵字！<span class="en-sub" style="color:rgba(255,255,255,0.92);">Start Random Listen &amp; Pick</span></span>'
+          : '<span>✨ 開始隨機認字！<span class="en-sub" style="color:rgba(255,255,255,0.92);">Start Random Flashcards</span></span>';
 
         // Highlight selected random round count pill
         document.querySelectorAll('#count-pills .pill').forEach(btn => {
@@ -3243,7 +3699,7 @@
         const btn = $('listen-speak-btn');
         speakText(ch, (isSpeaking) => {
           btn.classList.toggle('speaking', isSpeaking);
-          btn.textContent = isSpeaking ? '🔊 正在讀出...' : '🔊 再聽一次發音';
+          btn.textContent = isSpeaking ? '🔊 正在讀出 · Speaking...' : '🔊 再聽一次 · Listen Again';
         });
       }
 
@@ -3293,8 +3749,8 @@
         });
 
         $('listen-hint').textContent = isCorrect
-          ? '🌟 好叻女呀！答啱咗！'
-          : `💪 正確嘅字係「${targetChar}」，睇清楚再記住佢！`;
+          ? '🌟 好叻女呀！答啱咗！ · Awesome! Correct!'
+          : `💪 正確嘅字係「${targetChar}」！ · The right word is "${targetChar}"!`;
 
         const correctCount = session.answers.filter(a => a.correct).length;
         const wrongCount = session.answers.length - correctCount;
@@ -3333,13 +3789,13 @@
         $('listen-stage').classList.toggle('active', isListen);
         $('btn-undo').style.visibility = isListen ? 'hidden' : 'visible';
         $('btn-undo').disabled = isListen || session.answers.length === 0;
-        $('btn-toggle-font').textContent = `字體：${settings.font === 'kai' ? '楷體' : '黑體'}`;
+        $('btn-toggle-font').textContent = `字體 Font：${settings.font === 'kai' ? '楷體 Kai' : '黑體 Sans'}`;
         $('kbd-hint').textContent = isListen
-          ? '電腦快捷鍵：空白鍵 再聽一次發音 ｜ 數字鍵 1–4 選擇字卡'
-          : '電腦快捷鍵：空白鍵 讀出個字 ｜ ← 讀錯 ｜ → 讀啱';
+          ? '快捷鍵 Shortcuts: Space Listen Again ｜ Keys 1–4 Pick Card'
+          : '快捷鍵 Shortcuts: Space Listen ｜ ← Wrong ｜ → Correct';
 
         if (isListen) {
-          $('listen-hint').textContent = '聽清楚發音，點揀下面正確嘅字！';
+          $('listen-hint').textContent = '聽清楚發音，點揀下面正確嘅字！ · Listen & tap the right word!';
           const grid = $('listen-grid');
           grid.innerHTML = '';
           const choices = buildListenChoices(currentChar);
@@ -3498,22 +3954,22 @@
 
         // Populate Summary UI
         let stars = '⭐';
-        let headline = '好努力呀！繼續加油！';
+        let headline = '好努力呀！繼續加油！ · Keep Going!';
         if (rate === 100) {
           stars = '⭐⭐⭐';
-          headline = '滿分！超級叻女呀！🎉';
+          headline = '滿分！超級叻女呀！🎉 Perfect Score!';
         } else if (rate >= 85) {
           stars = '⭐⭐⭐';
-          headline = '好叻女！認到絕大部分字！';
+          headline = '好叻女！認到絕大部分字！ · Great Job!';
         } else if (rate >= 60) {
           stars = '⭐⭐';
-          headline = '做得好好！越認越多字啦！';
+          headline = '做得好好！越認越多字啦！ · Well Done!';
         }
 
         const modePrefix = getModeLabel(session.mode, session.batchIndex, session.batchSplit, session.playStyle);
         $('summary-stars').textContent = stars;
         $('summary-headline').textContent = headline;
-        $('summary-sub').textContent = `【${modePrefix}】今次一共溫習咗 ${total} 個中文單字`;
+        $('summary-sub').textContent = `【${modePrefix}】今次溫咗 ${total} 字 · Practiced ${total} words`;
         $('sum-correct').textContent = correctList.length;
         $('sum-wrong').textContent = wrongList.length;
         $('sum-rate').textContent = `${rate}%`;
@@ -3860,6 +4316,30 @@
         $('bank-back-btn').addEventListener('click', () => showScreen('home'));
         $('settings-back-btn').addEventListener('click', () => showScreen('home'));
 
+        // Overview / Word Wall Mode
+        $('open-overview-btn').addEventListener('click', () => {
+          overviewState.filter = 'all';
+          showScreen('overview');
+        });
+        $('overview-back-btn').addEventListener('click', () => showScreen('home'));
+        $('overview-font-btn').addEventListener('click', () => {
+          settings.font = settings.font === 'kai' ? 'sans' : 'kai';
+          saveSettings();
+          renderOverviewScreen();
+        });
+        $('overview-replay-btn').addEventListener('click', () => {
+          if (overviewState.lastChar) {
+            selectOverviewChar(overviewState.lastChar, null);
+          }
+        });
+        document.querySelectorAll('#overview-split-toggle .split-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            overviewState.split = Number(btn.getAttribute('data-split')) === 5 ? 5 : 9;
+            overviewState.filter = 'all';
+            renderOverviewScreen();
+          });
+        });
+
         $('tile-mistakes').addEventListener('click', () => {
           if (mistakes.length > 0) {
             startSession('mistakes');
@@ -3998,7 +4478,7 @@
           const btn = $('speak-btn');
           speakText(ch, (isSpeaking) => {
             btn.classList.toggle('speaking', isSpeaking);
-            btn.textContent = isSpeaking ? '🔊 正在讀出...' : '🔊 讀出個字';
+            btn.textContent = isSpeaking ? '🔊 正在讀出 · Speaking...' : '🔊 讀出個字 · Listen';
           });
         });
 

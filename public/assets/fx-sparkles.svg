@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Decorative pastel stars and hearts sparkle cluster">
+  <defs>
+    <linearGradient id="fxs-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF4C2"/>
+      <stop offset="55%" stop-color="#F5B942"/>
+      <stop offset="100%" stop-color="#E0A024"/>
+    </linearGradient>
+    <linearGradient id="fxs-pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFC7DF"/>
+      <stop offset="100%" stop-color="#FF7EB3"/>
+    </linearGradient>
+    <linearGradient id="fxs-lav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6DBFF"/>
+      <stop offset="100%" stop-color="#B59AF7"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Large 4-Point Champagne Gold Star -->
+  <path d="M44 20 L48.5 34.5 L63 39 L48.5 43.5 L44 58 L39.5 43.5 L25 39 L39.5 34.5 Z" fill="url(#fxs-gold)"/>
+  <circle cx="44" cy="39" r="3.2" fill="#FFFDFB" opacity="0.85"/>
+
+  <!-- Medium 4-Point Gold Star -->
+  <path d="M124 72 L127.2 82.8 L138 86 L127.2 89.2 L124 100 L120.8 89.2 L110 86 L120.8 82.8 Z" fill="url(#fxs-gold)"/>
+  <circle cx="124" cy="86" r="2.2" fill="#FFFDFB" opacity="0.8"/>
+
+  <!-- Small 4-Point Gold Star -->
+  <path d="M56 118 L58.2 124.8 L65 127 L58.2 129.2 L56 136 L53.8 129.2 L47 127 L53.8 124.8 Z" fill="#F5B942" opacity="0.88"/>
+
+  <!-- Floating Blush-Pink Hearts -->
+  <path d="M114 30 C111.2 24.5 103 25 103 31.2 C103 37 111.2 41.5 114 44.5 C116.8 41.5 125 37 125 31.2 C125 25 116.8 24.5 114 30 Z" fill="url(#fxs-pink)" transform="rotate(14 114 35)"/>
+  <path d="M30 88 C28 84 22 84.5 22 89 C22 93.2 28 96.5 30 98.5 C32 96.5 38 93.2 38 89 C38 84.5 32 84 30 88 Z" fill="url(#fxs-pink)" opacity="0.88" transform="rotate(-16 30 91)"/>
+
+  <!-- Pastel Lavender Twinkle Diamonds -->
+  <path d="M84 54 L90 64 L84 74 L78 64 Z" fill="url(#fxs-lav)"/>
+  <path d="M100 120 L104.5 127.5 L100 135 L95.5 127.5 Z" fill="url(#fxs-lav)" opacity="0.9"/>
+
+  <!-- Soft Pearl & Champagne Shimmer Dots -->
+  <circle cx="80" cy="24" r="3.5" fill="#FFF2CC"/>
+  <circle cx="138" cy="48" r="2.8" fill="#FFFDFB" stroke="#FFD6E8" stroke-width="1.2"/>
+  <circle cx="22" cy="56" r="2.6" fill="#E4D9FF"/>
+  <circle cx="64" cy="92" r="3.2" fill="#FFFDFB" stroke="#FFE599" stroke-width="1.2"/>
+  <circle cx="136" cy="126" r="3" fill="#FFD6E8"/>
+  <circle cx="78" cy="144" r="2.4" fill="#FFF2CC"/>
+</svg>

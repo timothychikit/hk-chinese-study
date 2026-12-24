@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Sparkling princess heart jewel badge">
+  <defs>
+    <radialGradient id="bm-aura" cx="50%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#FFFDFB" stop-opacity="0.96"/>
+      <stop offset="58%" stop-color="#FFF2CC" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#FFD6E8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bm-gem-main" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFC2DC"/>
+      <stop offset="45%" stop-color="#FF6EA8"/>
+      <stop offset="100%" stop-color="#DE4382"/>
+    </linearGradient>
+    <linearGradient id="bm-gem-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDFB" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFB8D6" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="bm-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3BC"/>
+      <stop offset="50%" stop-color="#F5B942"/>
+      <stop offset="100%" stop-color="#D1941F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shimmering Halo -->
+  <circle cx="60" cy="64" r="54" fill="url(#bm-aura)"/>
+
+  <!-- Faceted Sparkling Heart Crystal Gem -->
+  <g stroke="#4D2F5E" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Outer Heart Gem Silhouette -->
+    <path d="M60 52 C52 38 24 39 24 62 C24 81 48 97 60 106 C72 97 96 81 96 62 C96 39 68 38 60 52 Z" fill="url(#bm-gem-main)"/>
+    <!-- Facet Planes -->
+    <path d="M60 52 L43 52 L34 64 L60 95 L86 64 L77 52 Z" fill="#FF89B8" stroke="#FFD6E8" stroke-width="1.6"/>
+    <path d="M43 52 L60 66 L77 52 L60 52 Z" fill="url(#bm-gem-top)" stroke="none"/>
+    <path d="M34 64 L60 66 L60 95 Z" fill="#E94E8D" opacity="0.45" stroke="none"/>
+    <path d="M86 64 L60 66 L60 95 Z" fill="#C93774" opacity="0.32" stroke="none"/>
+    <!-- Facet edge highlights -->
+    <path d="M24 62 L34 64 L60 66 L86 64 L96 62 M43 52 L60 66 L77 52 M60 66 L60 95 L60 106" fill="none" stroke="#FFE9F4" stroke-width="1.4" opacity="0.75"/>
+    <!-- Re-stroke crisp outer edge -->
+    <path d="M60 52 C52 38 24 39 24 62 C24 81 48 97 60 106 C72 97 96 81 96 62 C96 39 68 38 60 52 Z" fill="none" stroke="#4D2F5E" stroke-width="2.8"/>
+    <!-- Glossy Pearl Highlight -->
+    <ellipse cx="40" cy="56" rx="5.5" ry="3.2" transform="rotate(-28 40 56)" fill="#FFFDFB" opacity="0.88" stroke="none"/>
+  </g>
+
+  <!-- Tiny Golden Mini-Crown Perched on Top -->
+  <g stroke="#8A5A1E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M44 43 L40 24 L52 33 L60 17 L68 33 L80 24 L76 43 C66 46 54 46 44 43 Z" fill="url(#bm-gold)"/>
+    <circle cx="40" cy="22" r="2.6" fill="#FFFDFB"/>
+    <circle cx="60" cy="15" r="3.2" fill="#FFFDFB"/>
+    <circle cx="80" cy="22" r="2.6" fill="#FFFDFB"/>
+    <circle cx="60" cy="36" r="3" fill="#B59AF7" stroke="#5E429E" stroke-width="1.3"/>
+  </g>
+
+  <!-- 3 Crisp 4-Point Sparkle Glints -->
+  <path d="M20 28 L22.5 34.5 L29 37 L22.5 39.5 L20 46 L17.5 39.5 L11 37 L17.5 34.5 Z" fill="#F5B942"/>
+  <path d="M101 26 L103 31.5 L108.5 33.5 L103 35.5 L101 41 L99 35.5 L93.5 33.5 L99 31.5 Z" fill="#F5B942"/>
+  <path d="M98 84 L100 89 L105 91 L100 93 L98 98 L96 93 L91 91 L96 89 Z" fill="#FFFDFB" stroke="#F5B942" stroke-width="1"/>
+  <circle cx="22" cy="92" r="2.6" fill="#FFB8D6"/>
+  <circle cx="104" cy="64" r="2.2" fill="#FFE08A"/>
+</svg>

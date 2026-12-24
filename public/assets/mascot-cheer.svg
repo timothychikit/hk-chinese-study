@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Princess Bunny cheering happily">
+  <defs>
+    <radialGradient id="mc-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDFB" stop-opacity="0.96"/>
+      <stop offset="58%" stop-color="#FFF2CC" stop-opacity="0.65"/>
+      <stop offset="85%" stop-color="#FFE4F0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFE4F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mc-fur" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#FFFDFB"/>
+      <stop offset="100%" stop-color="#FFE9F2"/>
+    </linearGradient>
+    <linearGradient id="mc-ear" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFD2E6"/>
+      <stop offset="100%" stop-color="#FF9CC5"/>
+    </linearGradient>
+    <linearGradient id="mc-dress" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB6D5"/>
+      <stop offset="100%" stop-color="#FF74AE"/>
+    </linearGradient>
+    <linearGradient id="mc-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B8"/>
+      <stop offset="50%" stop-color="#F5B942"/>
+      <stop offset="100%" stop-color="#D99B26"/>
+    </linearGradient>
+    <linearGradient id="mc-lav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7C8FF"/>
+      <stop offset="100%" stop-color="#9C7CF2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Celebratory Glow Aura -->
+  <circle cx="100" cy="102" r="90" fill="url(#mc-aura)"/>
+  <!-- Floating hop shadow -->
+  <ellipse cx="100" cy="186" rx="34" ry="6.5" fill="#E6BBD4" opacity="0.45"/>
+
+  <!-- Bunny lifted slightly mid-hop -->
+  <g transform="translate(0, -6)">
+    <!-- Perked Joyful Ears -->
+    <g stroke="#4D2F5E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M82 67 C66 53 47 35 53 20 C59 10 75 18 85 37 C90 47 92 57 92 66 Z" fill="url(#mc-fur)"/>
+      <path d="M80 60 C69 49 56 36 60 26 C64 20 74 26 81 40 C85 48 86 55 85 60 Z" fill="url(#mc-ear)" stroke="none"/>
+
+      <path d="M118 67 C134 53 153 35 147 20 C141 10 125 18 115 37 C110 47 108 57 108 66 Z" fill="url(#mc-fur)"/>
+      <path d="M120 60 C131 49 144 36 140 26 C136 20 126 26 119 40 C115 48 114 55 115 60 Z" fill="url(#mc-ear)" stroke="none"/>
+    </g>
+
+    <!-- Happy Hopping Feet -->
+    <g stroke="#4D2F5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="81" cy="176" rx="11.5" ry="7.2" transform="rotate(-14 81 176)" fill="url(#mc-fur)"/>
+      <ellipse cx="119" cy="176" rx="11.5" ry="7.2" transform="rotate(14 119 176)" fill="url(#mc-fur)"/>
+    </g>
+
+    <!-- Both Paws Raised High in Celebration -->
+    <g stroke="#4D2F5E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M74 134 C55 129 40 112 39 97 C38 89 47 85 53 91 C59 97 64 112 77 121" fill="url(#mc-fur)"/>
+      <path d="M126 134 C145 129 160 112 161 97 C162 89 153 85 147 91 C141 97 136 112 123 121" fill="url(#mc-fur)"/>
+    </g>
+
+    <!-- Princess Dress -->
+    <g stroke="#4D2F5E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M77 126 C69 141 60 159 61 171 C74 179 126 179 139 171 C140 159 131 141 123 126 Z" fill="url(#mc-dress)"/>
+      <path d="M64 169 Q73 164 82 170 Q91 165 100 171 Q109 165 118 170 Q127 164 136 169" fill="none" stroke="#FFEAF4" stroke-width="3"/>
+      <!-- Scalloped Collar -->
+      <path d="M77 126 C82 137 92 139 100 133 C108 139 118 137 123 126 C115 130 85 130 77 126 Z" fill="#FFFDFB"/>
+      <!-- Lavender Bow -->
+      <path d="M100 135 L88 129 C85 133 86 139 90 140 L100 136 L110 140 C114 139 115 133 112 129 Z" fill="url(#mc-lav)" stroke-width="2.4"/>
+      <circle cx="100" cy="135" r="3.8" fill="#B59AF7" stroke-width="2.4"/>
+    </g>
+
+    <!-- Head -->
+    <g>
+      <path d="M60 97 C60 74 76 59 100 59 C124 59 140 74 140 97 C140 118 124 131 100 131 C76 131 60 118 60 97 Z" fill="url(#mc-fur)" stroke="#4D2F5E" stroke-width="3.2" stroke-linejoin="round"/>
+      <!-- Glowing Rosy Cheeks -->
+      <ellipse cx="72" cy="105" rx="9.5" ry="5.8" fill="#FF84B5" opacity="0.65"/>
+      <ellipse cx="128" cy="105" rx="9.5" ry="5.8" fill="#FF84B5" opacity="0.65"/>
+      <!-- Joyful Curved Smiling Eyes (^ ^) -->
+      <path d="M74 96 C77 88 87 88 90 96" fill="none" stroke="#362047" stroke-width="4" stroke-linecap="round"/>
+      <path d="M110 96 C113 88 123 88 126 96" fill="none" stroke="#362047" stroke-width="4" stroke-linecap="round"/>
+      <!-- Tiny eyelash accents -->
+      <path d="M74 93 L71 90" stroke="#4D2F5E" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M126 93 L129 90" stroke="#4D2F5E" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Nose & Happy Open Laughing Smile -->
+      <path d="M97 100 C97 98 103 98 103 100 C103 102 101 103.5 100 104 C99 103.5 97 102 97 100 Z" fill="#FF6EA8"/>
+      <path d="M92 107 Q100 111 108 107 C107 116 93 116 92 107 Z" fill="#FF8AB8" stroke="#4D2F5E" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Princess Gold Crown -->
+    <g stroke="#8A5A1E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M84 61 L81 43 L92 51 L100 37 L108 51 L119 43 L116 61 C106 64 94 64 84 61 Z" fill="url(#mc-gold)"/>
+      <circle cx="81" cy="41.5" r="2.6" fill="#FFFDFB"/>
+      <circle cx="100" cy="35.5" r="3.2" fill="#FFFDFB"/>
+      <circle cx="119" cy="41.5" r="2.6" fill="#FFFDFB"/>
+      <ellipse cx="100" cy="54" rx="3.8" ry="4.5" fill="#FF6EA8" stroke="#9C2D5F" stroke-width="1.4"/>
+      <circle cx="99" cy="52.5" r="1.2" fill="#FFFFFF" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Ring of Celebration Stars & Pink Hearts -->
+  <path d="M30 48 L33 56 L41 59 L33 62 L30 70 L27 62 L19 59 L27 56 Z" fill="#F5B942"/>
+  <path d="M170 46 L173 54 L181 57 L173 60 L170 68 L167 60 L159 57 L167 54 Z" fill="#F5B942"/>
+  <path d="M168 124 L170 129.5 L175.5 131.5 L170 133.5 L168 139 L166 133.5 L160.5 131.5 L166 129.5 Z" fill="#9C7CF2"/>
+  <path d="M34 128 L36 133 L41 135 L36 137 L34 142 L32 137 L27 135 L32 133 Z" fill="#F5B942"/>
+  <!-- Cute Floating Hearts -->
+  <path d="M100 18 C97 12 88 13 88 20 C88 26 97 30 100 33 C103 30 112 26 112 20 C112 13 103 12 100 18 Z" fill="#FF6EA8" transform="translate(-42, 67) scale(0.68) rotate(-14 100 22)"/>
+  <path d="M100 18 C97 12 88 13 88 20 C88 26 97 30 100 33 C103 30 112 26 112 20 C112 13 103 12 100 18 Z" fill="#FF6EA8" transform="translate(106, 67) scale(0.68) rotate(14 100 22)"/>
+  <circle cx="48" cy="36" r="3" fill="#B59AF7"/>
+  <circle cx="154" cy="34" r="3" fill="#FF9BC2"/>
+  <circle cx="24" cy="112" r="2.5" fill="#FFE08A"/>
+  <circle cx="176" cy="108" r="2.5" fill="#FFE08A"/>
+</svg>

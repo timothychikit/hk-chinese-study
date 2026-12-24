@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Dreamy fairytale pastel clouds">
+  <defs>
+    <linearGradient id="bgc-lav" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2EAFF"/>
+      <stop offset="100%" stop-color="#FAF7FF"/>
+    </linearGradient>
+    <linearGradient id="bgc-blush" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE8F3"/>
+      <stop offset="100%" stop-color="#FFF5FA"/>
+    </linearGradient>
+    <linearGradient id="bgc-pearl" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="100%" stop-color="#FFF7FB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle Distant Sky Twinkles -->
+  <path d="M96 24 L98 30 L104 32 L98 34 L96 40 L94 34 L88 32 L94 30 Z" fill="#F5B942" opacity="0.45"/>
+  <path d="M472 20 L473.8 25 L479 26.8 L473.8 28.5 L472 33.5 L470.2 28.5 L465 26.8 L470.2 25 Z" fill="#C3ACFA" opacity="0.5"/>
+  <circle cx="294" cy="26" r="2.8" fill="#FFB8D6" opacity="0.45"/>
+  <circle cx="536" cy="46" r="2.4" fill="#FFE08A" opacity="0.5"/>
+
+  <!-- Back Layer: Pale Lavender Mist Clouds -->
+  <path d="M-20 180 L-20 108 C4 92 34 90 56 106 C76 76 124 72 152 98 C178 82 216 86 236 108 C264 74 320 70 352 100 C376 80 416 82 438 104 C466 72 522 72 550 102 C570 90 594 94 620 108 L620 180 Z" fill="url(#bgc-lav)" opacity="0.78"/>
+
+  <!-- Middle Layer: Soft Rose-Blush Clouds -->
+  <path d="M-20 180 L-20 128 C12 104 56 104 82 126 C110 96 164 96 192 124 C218 108 256 112 276 132 C308 98 364 96 394 126 C422 106 468 108 492 130 C520 100 572 100 620 126 L620 180 Z" fill="url(#bgc-blush)" opacity="0.88"/>
+
+  <!-- Front Layer: Creamy Pearl-White Billowy Clouds -->
+  <path d="M-20 180 L-20 148 C10 126 52 128 74 148 C98 120 148 120 174 146 C202 126 244 128 268 150 C296 122 350 122 378 148 C406 128 450 130 474 150 C504 122 556 120 584 146 C598 138 612 140 620 148 L620 180 Z" fill="url(#bgc-pearl)" opacity="0.97"/>
+</svg>

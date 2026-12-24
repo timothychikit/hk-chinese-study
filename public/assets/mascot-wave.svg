@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Princess Bunny waving hello">
+  <defs>
+    <radialGradient id="mw-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDFB" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#FFE4F0" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F3ECFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mw-fur" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="72%" stop-color="#FFFDFB"/>
+      <stop offset="100%" stop-color="#FFE9F2"/>
+    </linearGradient>
+    <linearGradient id="mw-ear" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFD2E6"/>
+      <stop offset="100%" stop-color="#FF9CC5"/>
+    </linearGradient>
+    <linearGradient id="mw-dress" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFB6D5"/>
+      <stop offset="100%" stop-color="#FF7EB3"/>
+    </linearGradient>
+    <linearGradient id="mw-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1B8"/>
+      <stop offset="50%" stop-color="#F5B942"/>
+      <stop offset="100%" stop-color="#D99B26"/>
+    </linearGradient>
+    <linearGradient id="mw-lav" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7C8FF"/>
+      <stop offset="100%" stop-color="#9C7CF2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft storybook aura -->
+  <circle cx="100" cy="108" r="88" fill="url(#mw-aura)"/>
+  <!-- Ground shadow -->
+  <ellipse cx="100" cy="184" rx="44" ry="8" fill="#E9C2D8" opacity="0.45"/>
+
+  <!-- Left Ear -->
+  <g stroke="#4D2F5E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 68 C72 52 57 32 63 18 C69 8 83 18 89 37 C92 48 93 58 92 67 Z" fill="url(#mw-fur)"/>
+    <path d="M82 61 C74 49 65 34 69 24 C73 18 81 26 85 40 C87 48 87 55 86 61 Z" fill="url(#mw-ear)" stroke="none"/>
+    <!-- Right Ear -->
+    <path d="M116 68 C128 52 143 32 137 18 C131 8 117 18 111 37 C108 48 107 58 108 67 Z" fill="url(#mw-fur)"/>
+    <path d="M118 61 C126 49 135 34 131 24 C127 18 119 26 115 40 C113 48 113 55 114 61 Z" fill="url(#mw-ear)" stroke="none"/>
+  </g>
+
+  <!-- Little feet peeking below dress -->
+  <g stroke="#4D2F5E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="83" cy="177" rx="12" ry="7.5" fill="url(#mw-fur)"/>
+    <ellipse cx="117" cy="177" rx="12" ry="7.5" fill="url(#mw-fur)"/>
+  </g>
+
+  <!-- Princess Dress -->
+  <g stroke="#4D2F5E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M77 128 C71 142 63 162 63 173 C75 180 125 180 137 173 C137 162 129 142 123 128 Z" fill="url(#mw-dress)"/>
+    <!-- Delicate lace hem -->
+    <path d="M66 171 Q74 166 82 172 Q91 167 100 173 Q109 167 118 172 Q126 166 134 171" fill="none" stroke="#FFE9F3" stroke-width="3"/>
+    <!-- Scalloped Pearl Collar -->
+    <path d="M77 128 C82 139 92 141 100 135 C108 141 118 139 123 128 C115 132 85 132 77 128 Z" fill="#FFFDFB"/>
+    <!-- Lavender Neck Bow -->
+    <path d="M100 137 L88 131 C85 135 86 141 90 142 L100 138 L110 142 C114 141 115 135 112 131 Z" fill="url(#mw-lav)" stroke-width="2.4"/>
+    <circle cx="100" cy="137" r="3.8" fill="#B59AF7" stroke-width="2.4"/>
+  </g>
+
+  <!-- Waving Right Paw (viewer's left) -->
+  <g stroke="#4D2F5E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 135 C60 134 45 123 41 111 C38 103 45 96 52 100 C58 103 63 114 75 121" fill="url(#mw-fur)"/>
+    <!-- Friendly wave motion arcs -->
+    <path d="M31 101 C28 96 29 90 33 86" fill="none" stroke="#FF6EA8" stroke-width="2.5"/>
+    <path d="M24 105 C21 98 22 90 27 84" fill="none" stroke="#F5B942" stroke-width="2.2" opacity="0.85"/>
+  </g>
+
+  <!-- Wand & Left Paw (viewer's right) -->
+  <g stroke="#4D2F5E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Wand stick -->
+    <line x1="138" y1="149" x2="162" y2="96" stroke="#D99B26" stroke-width="4.5"/>
+    <line x1="138" y1="149" x2="162" y2="96" stroke="#FFE89E" stroke-width="2"/>
+    <!-- Tiny ribbon on wand -->
+    <path d="M155 112 C164 111 169 116 165 122 C161 124 156 118 155 112 Z" fill="#FF8AB8" stroke-width="2"/>
+    <!-- Wand Star Topper -->
+    <path d="M164 78 L168.5 88 L179 89.5 L171.2 96.8 L173.2 107.2 L164 102 L154.8 107.2 L156.8 96.8 L149 89.5 L159.5 88 Z" fill="url(#mw-gold)" stroke="#8A5A1E" stroke-width="2.2"/>
+    <circle cx="164" cy="94" r="3" fill="#FFFDFB" opacity="0.7" stroke="none"/>
+    <!-- Bunny paw holding wand -->
+    <path d="M124 134 C135 135 147 137 150 130 C152 124 146 119 139 122 C133 124 128 124 123 124" fill="url(#mw-fur)" stroke="#4D2F5E" stroke-width="3.2"/>
+  </g>
+
+  <!-- Head -->
+  <g>
+    <path d="M60 99 C60 76 76 61 100 61 C124 61 140 76 140 99 C140 120 124 133 100 133 C76 133 60 120 60 99 Z" fill="url(#mw-fur)" stroke="#4D2F5E" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Rosy Cheeks -->
+    <ellipse cx="73" cy="107" rx="8.5" ry="5.2" fill="#FF94BC" opacity="0.55"/>
+    <ellipse cx="127" cy="107" rx="8.5" ry="5.2" fill="#FF94BC" opacity="0.55"/>
+    <!-- Eyes -->
+    <ellipse cx="83" cy="96" rx="6.2" ry="7.4" fill="#362047"/>
+    <circle cx="81" cy="93" r="2.6" fill="#FFFFFF"/>
+    <circle cx="85.2" cy="98.8" r="1.2" fill="#FFFFFF"/>
+    <path d="M76 92 C74 90 73 89 72 89" fill="none" stroke="#4D2F5E" stroke-width="2.2" stroke-linecap="round"/>
+
+    <ellipse cx="117" cy="96" rx="6.2" ry="7.4" fill="#362047"/>
+    <circle cx="115" cy="93" r="2.6" fill="#FFFFFF"/>
+    <circle cx="119.2" cy="98.8" r="1.2" fill="#FFFFFF"/>
+    <path d="M124 92 C126 90 127 89 128 89" fill="none" stroke="#4D2F5E" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Nose & Smile -->
+    <path d="M97 102 C97 100 103 100 103 102 C103 104 101 105.8 100 106.2 C99 105.8 97 104 97 102 Z" fill="#FF6EA8"/>
+    <path d="M92.5 109.5 Q96.5 114 100 109.5 Q103.5 114 107.5 109.5" fill="none" stroke="#4D2F5E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Princess Gold Crown -->
+  <g stroke="#8A5A1E" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M84 63 L81 45 L92 53 L100 39 L108 53 L119 45 L116 63 C106 66 94 66 84 63 Z" fill="url(#mw-gold)"/>
+    <circle cx="81" cy="43.5" r="2.6" fill="#FFFDFB"/>
+    <circle cx="100" cy="37.5" r="3.2" fill="#FFFDFB"/>
+    <circle cx="119" cy="43.5" r="2.6" fill="#FFFDFB"/>
+    <!-- Center Pink Gem -->
+    <ellipse cx="100" cy="56" rx="3.8" ry="4.5" fill="#FF6EA8" stroke="#9C2D5F" stroke-width="1.4"/>
+    <circle cx="99" cy="54.5" r="1.2" fill="#FFFFFF" stroke="none"/>
+  </g>
+
+  <!-- Floating Sparkles -->
+  <path d="M42 54 L44.5 61 L51.5 63.5 L44.5 66 L42 73 L39.5 66 L32.5 63.5 L39.5 61 Z" fill="#F5B942"/>
+  <path d="M168 44 L170 49.5 L175.5 51.5 L170 53.5 L168 59 L166 53.5 L160.5 51.5 L166 49.5 Z" fill="#FF6EA8"/>
+  <circle cx="54" cy="44" r="2.8" fill="#C3ACFA"/>
+  <circle cx="152" cy="64" r="2.4" fill="#FFE08A"/>
+</svg>

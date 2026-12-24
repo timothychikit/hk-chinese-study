@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" role="img" aria-label="Sparkling golden princess crown trophy">
+  <defs>
+    <radialGradient id="tc-aura" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#FFFDFB" stop-opacity="0.98"/>
+      <stop offset="52%" stop-color="#FFF1C2" stop-opacity="0.72"/>
+      <stop offset="82%" stop-color="#FFE4F0" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFE4F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tc-gold-body" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFF5C4"/>
+      <stop offset="42%" stop-color="#F7C44F"/>
+      <stop offset="82%" stop-color="#E5A224"/>
+      <stop offset="100%" stop-color="#CC8A14"/>
+    </linearGradient>
+    <linearGradient id="tc-gold-band" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D9981E"/>
+      <stop offset="28%" stop-color="#FFE79A"/>
+      <stop offset="52%" stop-color="#F5B942"/>
+      <stop offset="76%" stop-color="#FFE79A"/>
+      <stop offset="100%" stop-color="#D1941F"/>
+    </linearGradient>
+    <linearGradient id="tc-heart" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFC2DC"/>
+      <stop offset="48%" stop-color="#FF6EA8"/>
+      <stop offset="100%" stop-color="#D93D7C"/>
+    </linearGradient>
+    <linearGradient id="tc-lav" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E6DBFF"/>
+      <stop offset="55%" stop-color="#B59AF7"/>
+      <stop offset="100%" stop-color="#8766E0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Golden-Blush Celebration Aura -->
+  <ellipse cx="100" cy="84" rx="92" ry="72" fill="url(#tc-aura)"/>
+  <!-- Delicate Radiant Rays -->
+  <g stroke="#FFE599" stroke-width="2.5" stroke-linecap="round" opacity="0.65">
+    <line x1="100" y1="8" x2="100" y2="18"/>
+    <line x1="56" y1="18" x2="62" y2="27"/>
+    <line x1="144" y1="18" x2="138" y2="27"/>
+    <line x1="26" y1="48" x2="35" y2="54"/>
+    <line x1="174" y1="48" x2="165" y2="54"/>
+  </g>
+  <!-- Ground Soft Shadow -->
+  <ellipse cx="100" cy="142" rx="64" ry="8" fill="#E6BBD4" opacity="0.45"/>
+
+  <!-- Ornate Storybook Princess Tiara / Crown -->
+  <g stroke="#7D5016" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back inner gold arches for depth -->
+    <path d="M52 114 C48 84 58 64 72 62 C82 78 118 78 128 62 C142 64 152 84 148 114 Z" fill="#D9981E" opacity="0.65"/>
+
+    <!-- Main 5-Peak Sculpted Gold Crown -->
+    <path d="M40 120 L27 64 C38 72 48 83 56 88 L64 46 C73 61 81 74 87 80 L100 32 L113 80 C119 74 127 61 136 46 L144 88 C152 83 162 72 173 64 L160 120 C138 131 62 131 40 120 Z" fill="url(#tc-gold-body)"/>
+
+    <!-- Lustrous Inner Highlight Ribbon -->
+    <path d="M45 113 L35 73 C44 81 52 89 58 93 L66 58 C74 71 81 82 88 86 L100 44 L112 86 C119 82 126 71 134 58 L142 93 C148 89 156 81 165 73 L155 113" fill="none" stroke="#FFF8D6" stroke-width="2.2" opacity="0.72"/>
+
+    <!-- Curved Crown Base Band -->
+    <path d="M39 114 C65 125 135 125 161 114 L158 130 C134 141 66 141 42 130 Z" fill="url(#tc-gold-band)"/>
+
+    <!-- Pearl Crown Peak Toppers -->
+    <circle cx="26" cy="60" r="5" fill="#FFFDFB"/>
+    <circle cx="64" cy="41" r="6" fill="#FFFDFB"/>
+    <circle cx="100" cy="26" r="7.5" fill="#FFFDFB"/>
+    <circle cx="136" cy="41" r="6" fill="#FFFDFB"/>
+    <circle cx="174" cy="60" r="5" fill="#FFFDFB"/>
+
+    <!-- Glowing Center Blush-Pink Heart Jewel -->
+    <path d="M100 84 C95 75 81 76 81 87 C81 97 95 106 100 111 C105 106 119 97 119 87 C119 76 105 75 100 84 Z" fill="url(#tc-heart)" stroke="#8A2A55" stroke-width="2.4"/>
+    <ellipse cx="91" cy="86" rx="4.2" ry="2.6" transform="rotate(-26 91 86)" fill="#FFFDFB" opacity="0.82" stroke="none"/>
+
+    <!-- Side Pastel Lavender Gems -->
+    <ellipse cx="64" cy="98" rx="7.5" ry="10" transform="rotate(-12 64 98)" fill="url(#tc-lav)" stroke="#553C9A" stroke-width="2.1"/>
+    <circle cx="61.5" cy="94" r="2.2" fill="#FFFDFB" opacity="0.85" stroke="none"/>
+
+    <ellipse cx="136" cy="98" rx="7.5" ry="10" transform="rotate(12 136 98)" fill="url(#tc-lav)" stroke="#553C9A" stroke-width="2.1"/>
+    <circle cx="133.5" cy="94" r="2.2" fill="#FFFDFB" opacity="0.85" stroke="none"/>
+
+    <!-- Delicate Pearl Beading Along Rim -->
+    <g fill="#FFFDFB" stroke="#B67C1A" stroke-width="1.2">
+      <circle cx="54" cy="126" r="3.4"/>
+      <circle cx="72" cy="130" r="3.6"/>
+      <circle cx="100" cy="132" r="4.2" fill="#FFB8D6"/>
+      <circle cx="128" cy="130" r="3.6"/>
+      <circle cx="146" cy="126" r="3.4"/>
+    </g>
+  </g>
+
+  <!-- Twinkling Sparkles -->
+  <path d="M36 28 L38.8 35.2 L46 38 L38.8 40.8 L36 48 L33.2 40.8 L26 38 L33.2 35.2 Z" fill="#F5B942"/>
+  <path d="M164 26 L166.8 33.2 L174 36 L166.8 38.8 L164 46 L161.2 38.8 L154 36 L161.2 33.2 Z" fill="#F5B942"/>
+  <path d="M180 102 L182 107 L187 109 L182 111 L180 116 L178 111 L173 109 L178 107 Z" fill="#FF6EA8"/>
+  <path d="M20 100 L22 105 L27 107 L22 109 L20 114 L18 109 L13 107 L18 105 Z" fill="#B59AF7"/>
+  <circle cx="80" cy="18" r="2.8" fill="#FF9BC2"/>
+  <circle cx="120" cy="18" r="2.8" fill="#B59AF7"/>
+</svg>

@@ -1,11 +1,21 @@
-const CACHE_NAME = 'chinese-study-game-v9';
+const CACHE_NAME = 'chinese-study-game-v10';
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icon.svg',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './assets/mascot-wave.svg',
+  './assets/mascot-cheer.svg',
+  './assets/mascot-encourage.svg',
+  './assets/mode-wordwall.svg',
+  './assets/mode-listen.svg',
+  './assets/mode-read.svg',
+  './assets/badge-mistakes.svg',
+  './assets/trophy-crown.svg',
+  './assets/fx-sparkles.svg',
+  './assets/bg-clouds.svg'
 ];
 
 self.addEventListener('install', (event) => {

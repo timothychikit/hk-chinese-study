@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="Pastel fairytale storybook castle">
+  <defs>
+    <radialGradient id="mrd-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDFB" stop-opacity="0.96"/>
+      <stop offset="62%" stop-color="#FFF2CC" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#FFE4F0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mrd-wall" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="100%" stop-color="#FFEAF3"/>
+    </linearGradient>
+    <linearGradient id="mrd-pink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFC7DF"/>
+      <stop offset="100%" stop-color="#FF97C2"/>
+    </linearGradient>
+    <linearGradient id="mrd-roof" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D2C1FF"/>
+      <stop offset="100%" stop-color="#9C7CF2"/>
+    </linearGradient>
+    <linearGradient id="mrd-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2B8"/>
+      <stop offset="100%" stop-color="#F5B942"/>
+    </linearGradient>
+    <linearGradient id="mrd-door" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE69D"/>
+      <stop offset="100%" stop-color="#FF8CB9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft Warm Storybook Aura -->
+  <circle cx="90" cy="90" r="82" fill="url(#mrd-aura)"/>
+
+  <!-- Castle Structure -->
+  <g stroke="#4D2F5E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Central Tall Spire -->
+    <rect x="75" y="62" width="30" height="44" rx="4" fill="url(#mrd-wall)"/>
+    <path d="M68 64 L90 27 L112 64 Z" fill="url(#mrd-roof)"/>
+    <!-- Gold pennant on center spire -->
+    <line x1="90" y1="27" x2="90" y2="13" stroke="#8A5A1E" stroke-width="2.4"/>
+    <path d="M90 13 L107 18 L90 23 Z" fill="url(#mrd-gold)" stroke="#8A5A1E" stroke-width="1.8"/>
+
+    <!-- Left & Right Blush Side Towers -->
+    <rect x="38" y="88" width="26" height="58" rx="4" fill="url(#mrd-pink)"/>
+    <path d="M33 90 L51 58 L69 90 Z" fill="url(#mrd-roof)"/>
+    <line x1="51" y1="58" x2="51" y2="46" stroke="#8A5A1E" stroke-width="2.2"/>
+    <path d="M51 46 L65 50 L51 54 Z" fill="url(#mrd-gold)" stroke="#8A5A1E" stroke-width="1.6"/>
+
+    <rect x="116" y="88" width="26" height="58" rx="4" fill="url(#mrd-pink)"/>
+    <path d="M111 90 L129 58 L147 90 Z" fill="url(#mrd-roof)"/>
+    <line x1="129" y1="58" x2="129" y2="46" stroke="#8A5A1E" stroke-width="2.2"/>
+    <path d="M129 46 L143 50 L129 54 Z" fill="url(#mrd-gold)" stroke="#8A5A1E" stroke-width="1.6"/>
+
+    <!-- Main Central Castle Keep -->
+    <path d="M58 96 L58 146 L122 146 L122 96 L112 96 L112 103 L102 103 L102 96 L94 96 L94 103 L86 103 L86 96 L78 96 L78 103 L68 103 L68 96 Z" fill="url(#mrd-wall)"/>
+
+    <!-- Gold trim beneath roofs -->
+    <line x1="70" y1="64" x2="110" y2="64" stroke="#F5B942" stroke-width="3.2"/>
+    <line x1="35" y1="90" x2="67" y2="90" stroke="#F5B942" stroke-width="3"/>
+    <line x1="113" y1="90" x2="145" y2="90" stroke="#F5B942" stroke-width="3"/>
+
+    <!-- Cute Arched Windows -->
+    <path d="M84 85 L84 75 C84 70 96 70 96 75 L96 85 Z" fill="#FFF2CC" stroke-width="2.2"/>
+    <path d="M46 112 L46 104 C46 100 56 100 56 104 L56 112 Z" fill="#FFFDFB" stroke-width="2"/>
+    <path d="M124 112 L124 104 C124 100 134 100 134 104 L134 112 Z" fill="#FFFDFB" stroke-width="2"/>
+
+    <!-- Warm Glowing Heart-Crested Archway -->
+    <path d="M77 146 L77 125 C77 115 103 115 103 125 L103 146 Z" fill="url(#mrd-door)"/>
+    <line x1="90" y1="118" x2="90" y2="146" stroke="#4D2F5E" stroke-width="2"/>
+    <!-- Little heart medallion above doorway -->
+    <path d="M90 107 C88.5 103.8 84 104.2 84 107.8 C84 111 88.5 113.5 90 115 C91.5 113.5 96 111 96 107.8 C96 104.2 91.5 103.8 90 107 Z" fill="#FF6EA8" stroke="#4D2F5E" stroke-width="1.8"/>
+  </g>
+
+  <!-- Fluffy Storybook Cloud Base -->
+  <g stroke="#EBC8DC" stroke-width="2.2" stroke-linejoin="round">
+    <path d="M26 156 C20 156 18 147 24 143 C24 134 36 130 44 137 C50 131 64 132 69 140 C77 134 91 135 96 142 C104 135 118 134 126 141 C134 133 148 135 152 143 C160 145 160 156 152 156 Z" fill="#FFFDFB"/>
+  </g>
+  <!-- Subtle blush underside on clouds -->
+  <path d="M32 154 C54 150 126 150 148 154" fill="none" stroke="#FFE2F0" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Glowing Star & Sparkles Above Spire -->
+  <path d="M32 42 L34.5 48.5 L41 51 L34.5 53.5 L32 60 L29.5 53.5 L23 51 L29.5 48.5 Z" fill="#F5B942"/>
+  <path d="M148 34 L150.5 40.5 L157 43 L150.5 45.5 L148 52 L145.5 45.5 L139 43 L145.5 40.5 Z" fill="#FF6EA8"/>
+  <path d="M72 22 L73.8 26.5 L78.5 28.2 L73.8 30 L72 34.5 L70.2 30 L65.5 28.2 L70.2 26.5 Z" fill="#F5B942"/>
+  <circle cx="118" cy="28" r="2.8" fill="#B59AF7"/>
+  <circle cx="24" cy="76" r="2.4" fill="#FF9BC2"/>
+  <circle cx="158" cy="72" r="2.4" fill="#FFE08A"/>
+</svg>
